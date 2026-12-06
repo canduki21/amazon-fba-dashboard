@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-06T04:57:18.988Z",
+  "lastUpdated": "2026-12-06T14:55:04.037Z",
   "inventory": [
     {
       "asin": "B0HHFJ7PMW",
@@ -451,7 +451,7 @@
           "futureSupplyBuyableQuantity": 12
         }
       },
-      "lastUpdatedTime": "2026-12-03T23:56:19Z",
+      "lastUpdatedTime": "2026-12-06T14:18:46Z",
       "productName": "Lunar Mare Engineering Grade Regolith Simulant LMS-1E – JSC-1A Successor Moon Soil Simulant for Research, Hardware Testing, Lunar Studies, and Engineering Projects (1, Kilogram) (LMS-1E)",
       "totalQuantity": 21,
       "stores": []
@@ -592,14 +592,14 @@
       "sellerSku": "LC-M9RA-IUOW",
       "condition": "NewItem",
       "inventoryDetails": {
-        "fulfillableQuantity": 52,
+        "fulfillableQuantity": 57,
         "inboundWorkingQuantity": 0,
         "inboundShippedQuantity": 16,
         "inboundReceivingQuantity": 0,
         "reservedQuantity": {
-          "totalReservedQuantity": 41,
+          "totalReservedQuantity": 36,
           "pendingCustomerOrderQuantity": 0,
-          "pendingTransshipmentQuantity": 41,
+          "pendingTransshipmentQuantity": 36,
           "fcProcessingQuantity": 0
         },
         "researchingQuantity": {
@@ -633,7 +633,7 @@
           "futureSupplyBuyableQuantity": 46
         }
       },
-      "lastUpdatedTime": "2026-12-06T00:00:22Z",
+      "lastUpdatedTime": "2026-12-06T14:38:10Z",
       "productName": "Lunar Highlands Regolith Simulant LHS-1 – High-Fidelity Moon Soil Simulant for Research, Hardware Testing, Rover Studies, and Geotechnical Studies (1, Kilogram)",
       "totalQuantity": 109,
       "stores": []
@@ -763,7 +763,7 @@
           "futureSupplyBuyableQuantity": 0
         }
       },
-      "lastUpdatedTime": "2026-12-06T04:23:27Z",
+      "lastUpdatedTime": "2026-12-06T14:18:33Z",
       "productName": "Lunar Highlands Engineering Grade Regolith Simulant LHS-1E – Moon Soil Simulant for Rover Testing, Research, Hardware Testing, and Geotechnical Studies (1, Kilogram)",
       "totalQuantity": 131,
       "stores": []
@@ -1212,84 +1212,6 @@
     }
   ],
   "orders": [
-    {
-      "BuyerInfo": {},
-      "AmazonOrderId": "113-3748333-6152205",
-      "EarliestShipDate": "2026-11-07T07:59:59Z",
-      "SalesChannel": "Amazon.com",
-      "OrderStatus": "Shipped",
-      "NumberOfItemsShipped": 1,
-      "OrderType": "StandardOrder",
-      "IsPremiumOrder": false,
-      "IsPrime": false,
-      "FulfillmentChannel": "AFN",
-      "NumberOfItemsUnshipped": 0,
-      "HasRegulatedItems": false,
-      "IsReplacementOrder": "false",
-      "IsSoldByAB": false,
-      "LatestShipDate": "2026-11-07T07:59:59Z",
-      "ShipServiceLevel": "Standard",
-      "IsISPU": false,
-      "MarketplaceId": "ATVPDKIKX0DER",
-      "PurchaseDate": "2026-11-06T05:57:05Z",
-      "ShippingAddress": {
-        "StateOrRegion": "IN",
-        "City": "FORT WAYNE",
-        "CountryCode": "US",
-        "County": "ALLEN"
-      },
-      "IsAccessPointOrder": false,
-      "SellerOrderId": "113-3748333-6152205",
-      "PaymentMethod": "Other",
-      "IsBusinessOrder": false,
-      "OrderTotal": {
-        "CurrencyCode": "USD",
-        "Amount": "69.00"
-      },
-      "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-11-07T06:17:20Z",
-      "ShipmentServiceLevelCategory": "Standard"
-    },
-    {
-      "BuyerInfo": {},
-      "AmazonOrderId": "111-8624953-4817814",
-      "EarliestShipDate": "2026-11-07T08:30:00Z",
-      "SalesChannel": "Amazon.com",
-      "OrderStatus": "Shipped",
-      "NumberOfItemsShipped": 1,
-      "OrderType": "StandardOrder",
-      "IsPremiumOrder": false,
-      "IsPrime": false,
-      "FulfillmentChannel": "AFN",
-      "NumberOfItemsUnshipped": 0,
-      "HasRegulatedItems": false,
-      "IsReplacementOrder": "false",
-      "IsSoldByAB": false,
-      "LatestShipDate": "2026-11-07T08:30:00Z",
-      "ShipServiceLevel": "Expedited",
-      "IsISPU": false,
-      "MarketplaceId": "ATVPDKIKX0DER",
-      "PurchaseDate": "2026-11-06T11:51:47Z",
-      "ShippingAddress": {
-        "StateOrRegion": "NY",
-        "City": "LANCASTER",
-        "CountryCode": "US"
-      },
-      "IsAccessPointOrder": false,
-      "SellerOrderId": "111-8624953-4817814",
-      "PaymentMethod": "Other",
-      "IsBusinessOrder": true,
-      "OrderTotal": {
-        "CurrencyCode": "USD",
-        "Amount": "65.55"
-      },
-      "PaymentMethodDetails": [
-        "Standard"
-      ],
-      "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-11-07T08:47:20Z",
-      "ShipmentServiceLevelCategory": "Expedited"
-    },
     {
       "BuyerInfo": {},
       "AmazonOrderId": "112-2131498-2414617",
@@ -2654,7 +2576,7 @@
         "Standard"
       ],
       "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-12-05T08:46:13Z",
+      "LastUpdateDate": "2026-12-06T11:12:36Z",
       "ShipmentServiceLevelCategory": "Expedited"
     },
     {
@@ -2876,7 +2798,7 @@
         "Invoice"
       ],
       "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-12-06T02:57:13Z",
+      "LastUpdateDate": "2026-12-06T09:14:51Z",
       "ShipmentServiceLevelCategory": "Standard"
     },
     {
@@ -3044,7 +2966,7 @@
       "revenuePerDay": 9.2,
       "avgPrice": 276,
       "daysRemaining": 300,
-      "orderByDate": "2027-09-02T04:57:18.617Z",
+      "orderByDate": "2027-09-02T14:55:03.650Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
@@ -3078,12 +3000,12 @@
       "fulfillableQty": 0,
       "inboundWorkingQty": 0,
       "fees": {
-        "totalFees": 17.22,
-        "referralFee": 10.23,
+        "totalFees": 17.24,
+        "referralFee": 10.25,
         "fbaFee": 6.99,
         "referralRate": 0.15,
-        "netAfterFees": 50.97,
-        "atPrice": 68.19
+        "netAfterFees": 51.11,
+        "atPrice": 68.35
       }
     },
     {
@@ -3092,25 +3014,25 @@
       "productName": "Mars Global Regolith Simulant MGS-1 – Martian Soil Simulant for Research, Hardware Testing, Rover Studies, ISRU Research, and Advanced Education (One Kilogram)",
       "totalQuantity": 27,
       "lastUpdatedTime": "2026-12-05T22:58:44Z",
-      "unitsSold30d": 17,
-      "revenue30d": 1159.2,
-      "velocity": 0.567,
-      "revenuePerDay": 38.64,
-      "avgPrice": 68.19,
-      "daysRemaining": 47,
-      "orderByDate": "2026-12-23T04:57:18.617Z",
-      "recommendedQty": 51,
+      "unitsSold30d": 16,
+      "revenue30d": 1093.65,
+      "velocity": 0.533,
+      "revenuePerDay": 36.46,
+      "avgPrice": 68.35,
+      "daysRemaining": 50,
+      "orderByDate": "2026-12-26T14:55:03.650Z",
+      "recommendedQty": 48,
       "urgency": "ok",
       "discoverable": true,
       "fulfillableQty": 27,
       "inboundWorkingQty": 0,
       "fees": {
-        "totalFees": 17.22,
-        "referralFee": 10.23,
+        "totalFees": 17.24,
+        "referralFee": 10.25,
         "fbaFee": 6.99,
         "referralRate": 0.15,
-        "netAfterFees": 50.97,
-        "atPrice": 68.19
+        "netAfterFees": 51.11,
+        "atPrice": 68.35
       }
     },
     {
@@ -3125,7 +3047,7 @@
       "revenuePerDay": 36.8,
       "avgPrice": 276,
       "daysRemaining": 165,
-      "orderByDate": "2027-04-20T04:57:18.617Z",
+      "orderByDate": "2027-04-20T14:55:03.650Z",
       "recommendedQty": 12,
       "urgency": "ok",
       "discoverable": true,
@@ -3190,7 +3112,7 @@
       "revenuePerDay": 2.3,
       "avgPrice": 69,
       "daysRemaining": 150,
-      "orderByDate": "2027-04-05T04:57:18.617Z",
+      "orderByDate": "2027-04-05T14:55:03.650Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
@@ -3217,7 +3139,7 @@
       "revenuePerDay": 4.6,
       "avgPrice": 69,
       "daysRemaining": 765,
-      "orderByDate": "2028-12-10T04:57:18.617Z",
+      "orderByDate": "2028-12-10T14:55:03.650Z",
       "recommendedQty": 6,
       "urgency": "ok",
       "discoverable": true,
@@ -3237,14 +3159,14 @@
       "sellerSku": "BB-E2EI-16S3",
       "productName": "Lunar Mare Engineering Grade Regolith Simulant LMS-1E – JSC-1A Successor Moon Soil Simulant for Research, Hardware Testing, Lunar Studies, and Engineering Projects (1, Kilogram) (LMS-1E)",
       "totalQuantity": 21,
-      "lastUpdatedTime": "2026-12-03T23:56:19Z",
+      "lastUpdatedTime": "2026-12-06T14:18:46Z",
       "unitsSold30d": 4,
       "revenue30d": 145.04,
       "velocity": 0.133,
       "revenuePerDay": 4.83,
       "avgPrice": 36.26,
       "daysRemaining": 157,
-      "orderByDate": "2027-04-12T04:57:18.617Z",
+      "orderByDate": "2027-04-12T14:55:03.650Z",
       "recommendedQty": 12,
       "urgency": "ok",
       "discoverable": true,
@@ -3271,7 +3193,7 @@
       "revenuePerDay": 1.4,
       "avgPrice": 21,
       "daysRemaining": 165,
-      "orderByDate": "2027-04-20T04:57:18.617Z",
+      "orderByDate": "2027-04-20T14:55:03.650Z",
       "recommendedQty": 6,
       "urgency": "ok",
       "discoverable": true,
@@ -3322,42 +3244,26 @@
       "urgency": "out-of-stock",
       "discoverable": false,
       "fulfillableQty": 0,
-      "inboundWorkingQty": 0,
-      "fees": {
-        "totalFees": 15.06,
-        "referralFee": 8.28,
-        "fbaFee": 6.78,
-        "referralRate": 0.12,
-        "netAfterFees": 53.94,
-        "atPrice": 69
-      }
+      "inboundWorkingQty": 0
     },
     {
       "asin": "B0D6WZPZJV",
       "sellerSku": "LC-M9RA-IUOW",
       "productName": "Lunar Highlands Regolith Simulant LHS-1 – High-Fidelity Moon Soil Simulant for Research, Hardware Testing, Rover Studies, and Geotechnical Studies (1, Kilogram)",
       "totalQuantity": 109,
-      "lastUpdatedTime": "2026-12-06T00:00:22Z",
-      "unitsSold30d": 1,
-      "revenue30d": 69,
-      "velocity": 0.033,
-      "revenuePerDay": 2.3,
-      "avgPrice": 69,
-      "daysRemaining": 3270,
-      "orderByDate": "2035-10-20T04:57:18.617Z",
-      "recommendedQty": 3,
-      "urgency": "ok",
+      "lastUpdatedTime": "2026-12-06T14:38:10Z",
+      "unitsSold30d": 0,
+      "revenue30d": 0,
+      "velocity": 0,
+      "revenuePerDay": 0,
+      "avgPrice": null,
+      "daysRemaining": null,
+      "orderByDate": null,
+      "recommendedQty": null,
+      "urgency": "no-sales",
       "discoverable": true,
-      "fulfillableQty": 52,
-      "inboundWorkingQty": 0,
-      "fees": {
-        "totalFees": 15.06,
-        "referralFee": 8.28,
-        "fbaFee": 6.78,
-        "referralRate": 0.12,
-        "netAfterFees": 53.94,
-        "atPrice": 69
-      }
+      "fulfillableQty": 57,
+      "inboundWorkingQty": 0
     },
     {
       "asin": "B0D6WZPZJV",
@@ -3376,15 +3282,7 @@
       "urgency": "out-of-stock",
       "discoverable": false,
       "fulfillableQty": 0,
-      "inboundWorkingQty": 0,
-      "fees": {
-        "totalFees": 15.06,
-        "referralFee": 8.28,
-        "fbaFee": 6.78,
-        "referralRate": 0.12,
-        "netAfterFees": 53.94,
-        "atPrice": 69
-      }
+      "inboundWorkingQty": 0
     },
     {
       "asin": "B0FM5NGXCW",
@@ -3418,14 +3316,14 @@
       "sellerSku": "LE-M9RA-IUOW",
       "productName": "Lunar Highlands Engineering Grade Regolith Simulant LHS-1E – Moon Soil Simulant for Rover Testing, Research, Hardware Testing, and Geotechnical Studies (1, Kilogram)",
       "totalQuantity": 131,
-      "lastUpdatedTime": "2026-12-06T04:23:27Z",
+      "lastUpdatedTime": "2026-12-06T14:18:33Z",
       "unitsSold30d": 17,
       "revenue30d": 720.3,
       "velocity": 0.567,
       "revenuePerDay": 24.01,
       "avgPrice": 42.37,
       "daysRemaining": 231,
-      "orderByDate": "2027-06-25T04:57:18.617Z",
+      "orderByDate": "2027-06-25T14:55:03.650Z",
       "recommendedQty": 51,
       "urgency": "ok",
       "discoverable": true,
@@ -3452,7 +3350,7 @@
       "revenuePerDay": 19.6,
       "avgPrice": 196,
       "daysRemaining": 130,
-      "orderByDate": "2027-03-16T04:57:18.617Z",
+      "orderByDate": "2027-03-16T14:55:03.650Z",
       "recommendedQty": 9,
       "urgency": "ok",
       "discoverable": true,
@@ -3536,7 +3434,7 @@
       "revenuePerDay": 1.4,
       "avgPrice": 42,
       "daysRemaining": 480,
-      "orderByDate": "2028-02-29T04:57:18.617Z",
+      "orderByDate": "2028-02-29T14:55:03.650Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
@@ -3601,7 +3499,7 @@
       "revenuePerDay": 18.4,
       "avgPrice": 276,
       "daysRemaining": 270,
-      "orderByDate": "2027-08-03T04:57:18.617Z",
+      "orderByDate": "2027-08-03T14:55:03.650Z",
       "recommendedQty": 6,
       "urgency": "ok",
       "discoverable": true,
@@ -3635,12 +3533,12 @@
       "fulfillableQty": 0,
       "inboundWorkingQty": 0,
       "fees": {
-        "totalFees": 17.22,
-        "referralFee": 10.23,
+        "totalFees": 17.24,
+        "referralFee": 10.25,
         "fbaFee": 6.99,
         "referralRate": 0.15,
-        "netAfterFees": 50.97,
-        "atPrice": 68.19
+        "netAfterFees": 51.11,
+        "atPrice": 68.35
       }
     }
   ]
