@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-09T19:43:56.692Z",
+  "lastUpdated": "2026-12-10T12:11:23.395Z",
   "inventory": [
     {
       "asin": "B0HHFJ7PMW",
@@ -98,15 +98,15 @@
       "sellerSku": "1N-OGY7-5MMW",
       "condition": "NewItem",
       "inventoryDetails": {
-        "fulfillableQuantity": 25,
+        "fulfillableQuantity": 21,
         "inboundWorkingQuantity": 0,
         "inboundShippedQuantity": 0,
         "inboundReceivingQuantity": 0,
         "reservedQuantity": {
-          "totalReservedQuantity": 2,
-          "pendingCustomerOrderQuantity": 2,
+          "totalReservedQuantity": 5,
+          "pendingCustomerOrderQuantity": 1,
           "pendingTransshipmentQuantity": 0,
-          "fcProcessingQuantity": 0
+          "fcProcessingQuantity": 4
         },
         "researchingQuantity": {
           "totalResearchingQuantity": 0,
@@ -139,9 +139,9 @@
           "futureSupplyBuyableQuantity": 0
         }
       },
-      "lastUpdatedTime": "2026-12-09T06:31:11Z",
+      "lastUpdatedTime": "2026-12-10T11:30:52Z",
       "productName": "Mars Global Regolith Simulant MGS-1 – Martian Soil Simulant for Research, Hardware Testing, Rover Studies, ISRU Research, and Advanced Education (One Kilogram)",
-      "totalQuantity": 27,
+      "totalQuantity": 26,
       "stores": []
     },
     {
@@ -415,58 +415,6 @@
         "inboundShippedQuantity": 0,
         "inboundReceivingQuantity": 0,
         "reservedQuantity": {
-          "totalReservedQuantity": 1,
-          "pendingCustomerOrderQuantity": 0,
-          "pendingTransshipmentQuantity": 0,
-          "fcProcessingQuantity": 1
-        },
-        "researchingQuantity": {
-          "totalResearchingQuantity": 0,
-          "researchingQuantityBreakdown": [
-            {
-              "name": "researchingQuantityInShortTerm",
-              "quantity": 0
-            },
-            {
-              "name": "researchingQuantityInMidTerm",
-              "quantity": 0
-            },
-            {
-              "name": "researchingQuantityInLongTerm",
-              "quantity": 0
-            }
-          ]
-        },
-        "unfulfillableQuantity": {
-          "totalUnfulfillableQuantity": 0,
-          "customerDamagedQuantity": 0,
-          "warehouseDamagedQuantity": 0,
-          "distributorDamagedQuantity": 0,
-          "carrierDamagedQuantity": 0,
-          "defectiveQuantity": 0,
-          "expiredQuantity": 0
-        },
-        "futureSupplyQuantity": {
-          "reservedFutureSupplyQuantity": 0,
-          "futureSupplyBuyableQuantity": 12
-        }
-      },
-      "lastUpdatedTime": "2026-12-09T02:50:03Z",
-      "productName": "Lunar Mare Engineering Grade Regolith Simulant LMS-1E – JSC-1A Successor Moon Soil Simulant for Research, Hardware Testing, Lunar Studies, and Engineering Projects (1, Kilogram) (LMS-1E)",
-      "totalQuantity": 19,
-      "stores": []
-    },
-    {
-      "asin": "B0D96Q9F68",
-      "fnSku": "X004PYKAKD",
-      "sellerSku": "FC-L4HM-QZ1N",
-      "condition": "NewItem",
-      "inventoryDetails": {
-        "fulfillableQuantity": 10,
-        "inboundWorkingQuantity": 0,
-        "inboundShippedQuantity": 0,
-        "inboundReceivingQuantity": 0,
-        "reservedQuantity": {
           "totalReservedQuantity": 0,
           "pendingCustomerOrderQuantity": 0,
           "pendingTransshipmentQuantity": 0,
@@ -500,10 +448,62 @@
         },
         "futureSupplyQuantity": {
           "reservedFutureSupplyQuantity": 0,
+          "futureSupplyBuyableQuantity": 12
+        }
+      },
+      "lastUpdatedTime": "2026-12-09T20:15:55Z",
+      "productName": "Lunar Mare Engineering Grade Regolith Simulant LMS-1E – JSC-1A Successor Moon Soil Simulant for Research, Hardware Testing, Lunar Studies, and Engineering Projects (1, Kilogram) (LMS-1E)",
+      "totalQuantity": 18,
+      "stores": []
+    },
+    {
+      "asin": "B0D96Q9F68",
+      "fnSku": "X004PYKAKD",
+      "sellerSku": "FC-L4HM-QZ1N",
+      "condition": "NewItem",
+      "inventoryDetails": {
+        "fulfillableQuantity": 9,
+        "inboundWorkingQuantity": 0,
+        "inboundShippedQuantity": 0,
+        "inboundReceivingQuantity": 0,
+        "reservedQuantity": {
+          "totalReservedQuantity": 1,
+          "pendingCustomerOrderQuantity": 0,
+          "pendingTransshipmentQuantity": 0,
+          "fcProcessingQuantity": 1
+        },
+        "researchingQuantity": {
+          "totalResearchingQuantity": 0,
+          "researchingQuantityBreakdown": [
+            {
+              "name": "researchingQuantityInShortTerm",
+              "quantity": 0
+            },
+            {
+              "name": "researchingQuantityInMidTerm",
+              "quantity": 0
+            },
+            {
+              "name": "researchingQuantityInLongTerm",
+              "quantity": 0
+            }
+          ]
+        },
+        "unfulfillableQuantity": {
+          "totalUnfulfillableQuantity": 0,
+          "customerDamagedQuantity": 0,
+          "warehouseDamagedQuantity": 0,
+          "distributorDamagedQuantity": 0,
+          "carrierDamagedQuantity": 0,
+          "defectiveQuantity": 0,
+          "expiredQuantity": 0
+        },
+        "futureSupplyQuantity": {
+          "reservedFutureSupplyQuantity": 0,
           "futureSupplyBuyableQuantity": 0
         }
       },
-      "lastUpdatedTime": "2026-12-06T15:50:10Z",
+      "lastUpdatedTime": "2026-12-10T05:04:48Z",
       "productName": "Lunar Simulated Soil Display Jars | Artemis and Apollo: The Moon in the Palm of Your Hand | Sealed Scientific Display for Collectors, Educators and Space Enthusiasts – Not a Toy",
       "totalQuantity": 10,
       "stores": []
@@ -592,14 +592,14 @@
       "sellerSku": "LC-M9RA-IUOW",
       "condition": "NewItem",
       "inventoryDetails": {
-        "fulfillableQuantity": 60,
+        "fulfillableQuantity": 61,
         "inboundWorkingQuantity": 0,
         "inboundShippedQuantity": 0,
         "inboundReceivingQuantity": 0,
         "reservedQuantity": {
-          "totalReservedQuantity": 49,
+          "totalReservedQuantity": 48,
           "pendingCustomerOrderQuantity": 1,
-          "pendingTransshipmentQuantity": 48,
+          "pendingTransshipmentQuantity": 47,
           "fcProcessingQuantity": 0
         },
         "researchingQuantity": {
@@ -633,7 +633,7 @@
           "futureSupplyBuyableQuantity": 30
         }
       },
-      "lastUpdatedTime": "2026-12-09T19:22:43Z",
+      "lastUpdatedTime": "2026-12-10T11:22:54Z",
       "productName": "Lunar Highlands Regolith Simulant LHS-1 – High-Fidelity Moon Soil Simulant for Research, Hardware Testing, Rover Studies, and Geotechnical Studies (1, Kilogram)",
       "totalQuantity": 109,
       "stores": []
@@ -722,22 +722,22 @@
       "sellerSku": "LE-M9RA-IUOW",
       "condition": "NewItem",
       "inventoryDetails": {
-        "fulfillableQuantity": 32,
+        "fulfillableQuantity": 48,
         "inboundWorkingQuantity": 0,
         "inboundShippedQuantity": 48,
         "inboundReceivingQuantity": 0,
         "reservedQuantity": {
-          "totalReservedQuantity": 49,
+          "totalReservedQuantity": 32,
           "pendingCustomerOrderQuantity": 0,
-          "pendingTransshipmentQuantity": 48,
-          "fcProcessingQuantity": 1
+          "pendingTransshipmentQuantity": 32,
+          "fcProcessingQuantity": 0
         },
         "researchingQuantity": {
-          "totalResearchingQuantity": 1,
+          "totalResearchingQuantity": 2,
           "researchingQuantityBreakdown": [
             {
               "name": "researchingQuantityInShortTerm",
-              "quantity": 1
+              "quantity": 2
             },
             {
               "name": "researchingQuantityInMidTerm",
@@ -760,12 +760,12 @@
         },
         "futureSupplyQuantity": {
           "reservedFutureSupplyQuantity": 0,
-          "futureSupplyBuyableQuantity": 62
+          "futureSupplyBuyableQuantity": 47
         }
       },
-      "lastUpdatedTime": "2026-12-09T15:56:37Z",
+      "lastUpdatedTime": "2026-12-10T10:15:30Z",
       "productName": "Lunar Highlands Engineering Grade Regolith Simulant LHS-1E – Moon Soil Simulant for Rover Testing, Research, Hardware Testing, and Geotechnical Studies (1, Kilogram)",
-      "totalQuantity": 129,
+      "totalQuantity": 128,
       "stores": []
     },
     {
@@ -969,15 +969,15 @@
       "sellerSku": "WT-YT56-01YK",
       "condition": "NewItem",
       "inventoryDetails": {
-        "fulfillableQuantity": 16,
+        "fulfillableQuantity": 15,
         "inboundWorkingQuantity": 0,
         "inboundShippedQuantity": 0,
         "inboundReceivingQuantity": 0,
         "reservedQuantity": {
-          "totalReservedQuantity": 0,
+          "totalReservedQuantity": 1,
           "pendingCustomerOrderQuantity": 0,
           "pendingTransshipmentQuantity": 0,
-          "fcProcessingQuantity": 0
+          "fcProcessingQuantity": 1
         },
         "researchingQuantity": {
           "totalResearchingQuantity": 0,
@@ -1010,7 +1010,7 @@
           "futureSupplyBuyableQuantity": 0
         }
       },
-      "lastUpdatedTime": "2026-12-08T19:34:03Z",
+      "lastUpdatedTime": "2026-12-10T03:00:01Z",
       "productName": "Martian Simulated Soil Display Jars | Curiosity and Perseverance: Mars in the Palm of Your Hand | Sealed Scientific Display for Collectors, Educators and Space Enthusiasts – Not a Toy",
       "totalQuantity": 16,
       "stores": []
@@ -1212,46 +1212,6 @@
     }
   ],
   "orders": [
-    {
-      "BuyerInfo": {},
-      "AmazonOrderId": "113-8725314-4396203",
-      "EarliestShipDate": "2026-11-10T07:59:59Z",
-      "SalesChannel": "Amazon.com",
-      "OrderStatus": "Shipped",
-      "NumberOfItemsShipped": 1,
-      "OrderType": "StandardOrder",
-      "IsPremiumOrder": false,
-      "IsPrime": false,
-      "FulfillmentChannel": "AFN",
-      "NumberOfItemsUnshipped": 0,
-      "HasRegulatedItems": false,
-      "IsReplacementOrder": "false",
-      "IsSoldByAB": false,
-      "LatestShipDate": "2026-11-10T07:59:59Z",
-      "ShipServiceLevel": "Expedited",
-      "IsISPU": false,
-      "MarketplaceId": "ATVPDKIKX0DER",
-      "PurchaseDate": "2026-11-10T03:24:52Z",
-      "ShippingAddress": {
-        "StateOrRegion": "NY",
-        "City": "Pine hill",
-        "CountryCode": "US"
-      },
-      "IsAccessPointOrder": false,
-      "SellerOrderId": "113-8725314-4396203",
-      "PaymentMethod": "Other",
-      "IsBusinessOrder": false,
-      "OrderTotal": {
-        "CurrencyCode": "USD",
-        "Amount": "52.92"
-      },
-      "PaymentMethodDetails": [
-        "Standard"
-      ],
-      "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-11-12T22:45:20Z",
-      "ShipmentServiceLevelCategory": "Expedited"
-    },
     {
       "BuyerInfo": {},
       "AmazonOrderId": "111-0470138-9189833",
@@ -2853,7 +2813,7 @@
     {
       "BuyerInfo": {},
       "AmazonOrderId": "113-4812442-6160220",
-      "EarliestShipDate": "2026-12-08T07:59:59Z",
+      "EarliestShipDate": "2026-12-09T07:59:59Z",
       "SalesChannel": "Amazon.com",
       "OrderStatus": "Pending",
       "NumberOfItemsShipped": 0,
@@ -2865,7 +2825,7 @@
       "HasRegulatedItems": false,
       "IsReplacementOrder": "false",
       "IsSoldByAB": false,
-      "LatestShipDate": "2026-12-08T07:59:59Z",
+      "LatestShipDate": "2026-12-09T07:59:59Z",
       "ShipServiceLevel": "Expedited",
       "IsISPU": false,
       "MarketplaceId": "ATVPDKIKX0DER",
@@ -2878,7 +2838,7 @@
         "Standard"
       ],
       "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-12-07T09:53:00Z",
+      "LastUpdateDate": "2026-12-10T11:42:56Z",
       "ShipmentServiceLevelCategory": "Expedited"
     },
     {
@@ -2926,13 +2886,13 @@
       "AmazonOrderId": "113-4009488-6609019",
       "EarliestShipDate": "2026-12-09T07:59:59Z",
       "SalesChannel": "Amazon.com",
-      "OrderStatus": "Pending",
-      "NumberOfItemsShipped": 0,
+      "OrderStatus": "Shipped",
+      "NumberOfItemsShipped": 1,
       "OrderType": "StandardOrder",
       "IsPremiumOrder": false,
       "IsPrime": false,
       "FulfillmentChannel": "AFN",
-      "NumberOfItemsUnshipped": 1,
+      "NumberOfItemsUnshipped": 0,
       "HasRegulatedItems": false,
       "IsReplacementOrder": "false",
       "IsSoldByAB": false,
@@ -2941,15 +2901,24 @@
       "IsISPU": false,
       "MarketplaceId": "ATVPDKIKX0DER",
       "PurchaseDate": "2026-12-08T15:53:12Z",
+      "ShippingAddress": {
+        "StateOrRegion": "MN",
+        "City": "SAINT CLOUD",
+        "CountryCode": "US"
+      },
       "IsAccessPointOrder": false,
       "SellerOrderId": "113-4009488-6609019",
       "PaymentMethod": "Other",
       "IsBusinessOrder": false,
+      "OrderTotal": {
+        "CurrencyCode": "USD",
+        "Amount": "52.92"
+      },
       "PaymentMethodDetails": [
         "Standard"
       ],
       "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-12-08T15:53:16Z",
+      "LastUpdateDate": "2026-12-09T20:14:47Z",
       "ShipmentServiceLevelCategory": "Expedited"
     },
     {
@@ -2957,13 +2926,13 @@
       "AmazonOrderId": "111-5042722-7273862",
       "EarliestShipDate": "2026-12-09T07:59:59Z",
       "SalesChannel": "Amazon.com",
-      "OrderStatus": "Pending",
-      "NumberOfItemsShipped": 0,
+      "OrderStatus": "Shipped",
+      "NumberOfItemsShipped": 1,
       "OrderType": "StandardOrder",
       "IsPremiumOrder": false,
       "IsPrime": false,
       "FulfillmentChannel": "AFN",
-      "NumberOfItemsUnshipped": 1,
+      "NumberOfItemsUnshipped": 0,
       "HasRegulatedItems": false,
       "IsReplacementOrder": "false",
       "IsSoldByAB": false,
@@ -2972,15 +2941,24 @@
       "IsISPU": false,
       "MarketplaceId": "ATVPDKIKX0DER",
       "PurchaseDate": "2026-12-09T02:21:48Z",
+      "ShippingAddress": {
+        "StateOrRegion": "AL",
+        "City": "MADISON",
+        "CountryCode": "US"
+      },
       "IsAccessPointOrder": false,
       "SellerOrderId": "111-5042722-7273862",
       "PaymentMethod": "Other",
       "IsBusinessOrder": false,
+      "OrderTotal": {
+        "CurrencyCode": "USD",
+        "Amount": "52.92"
+      },
       "PaymentMethodDetails": [
         "Standard"
       ],
       "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-12-09T02:21:51Z",
+      "LastUpdateDate": "2026-12-10T02:14:40Z",
       "ShipmentServiceLevelCategory": "Expedited"
     },
     {
@@ -3038,6 +3016,201 @@
       "IsGlobalExpressEnabled": false,
       "LastUpdateDate": "2026-12-09T09:54:39Z",
       "ShipmentServiceLevelCategory": "Expedited"
+    },
+    {
+      "BuyerInfo": {},
+      "AmazonOrderId": "114-3961517-4468214",
+      "EarliestShipDate": "2026-12-10T07:59:59Z",
+      "SalesChannel": "Amazon.com",
+      "OrderStatus": "Pending",
+      "NumberOfItemsShipped": 0,
+      "OrderType": "StandardOrder",
+      "IsPremiumOrder": false,
+      "IsPrime": false,
+      "FulfillmentChannel": "AFN",
+      "NumberOfItemsUnshipped": 1,
+      "HasRegulatedItems": false,
+      "IsReplacementOrder": "false",
+      "IsSoldByAB": false,
+      "LatestShipDate": "2026-12-10T07:59:59Z",
+      "ShipServiceLevel": "Expedited",
+      "IsISPU": false,
+      "MarketplaceId": "ATVPDKIKX0DER",
+      "PurchaseDate": "2026-12-09T21:13:35Z",
+      "IsAccessPointOrder": false,
+      "SellerOrderId": "114-3961517-4468214",
+      "PaymentMethod": "Other",
+      "IsBusinessOrder": false,
+      "PaymentMethodDetails": [
+        "Standard"
+      ],
+      "IsGlobalExpressEnabled": false,
+      "LastUpdateDate": "2026-12-09T21:13:38Z",
+      "ShipmentServiceLevelCategory": "Expedited"
+    },
+    {
+      "BuyerInfo": {},
+      "AmazonOrderId": "111-6463093-1088227",
+      "EarliestShipDate": "2026-12-10T07:59:59Z",
+      "SalesChannel": "Amazon.com",
+      "OrderStatus": "Pending",
+      "NumberOfItemsShipped": 0,
+      "OrderType": "StandardOrder",
+      "IsPremiumOrder": false,
+      "IsPrime": false,
+      "FulfillmentChannel": "AFN",
+      "NumberOfItemsUnshipped": 2,
+      "HasRegulatedItems": false,
+      "IsReplacementOrder": "false",
+      "IsSoldByAB": false,
+      "LatestShipDate": "2026-12-10T07:59:59Z",
+      "ShipServiceLevel": "Expedited",
+      "IsISPU": false,
+      "MarketplaceId": "ATVPDKIKX0DER",
+      "PurchaseDate": "2026-12-09T22:08:55Z",
+      "IsAccessPointOrder": false,
+      "SellerOrderId": "111-6463093-1088227",
+      "PaymentMethod": "Other",
+      "IsBusinessOrder": true,
+      "PaymentMethodDetails": [
+        "Invoice"
+      ],
+      "IsGlobalExpressEnabled": false,
+      "LastUpdateDate": "2026-12-09T22:09:00Z",
+      "ShipmentServiceLevelCategory": "Expedited"
+    },
+    {
+      "BuyerInfo": {},
+      "AmazonOrderId": "114-5946282-8316232",
+      "EarliestShipDate": "1970-01-01T00:00:00Z",
+      "SalesChannel": "Amazon.com",
+      "OrderStatus": "Canceled",
+      "NumberOfItemsShipped": 0,
+      "OrderType": "StandardOrder",
+      "IsPremiumOrder": false,
+      "IsPrime": false,
+      "FulfillmentChannel": "AFN",
+      "NumberOfItemsUnshipped": 0,
+      "HasRegulatedItems": false,
+      "IsReplacementOrder": "false",
+      "IsSoldByAB": false,
+      "LatestShipDate": "1970-01-01T00:00:00Z",
+      "ShipServiceLevel": "Expedited",
+      "IsISPU": false,
+      "MarketplaceId": "ATVPDKIKX0DER",
+      "PurchaseDate": "2026-12-09T22:29:38Z",
+      "IsAccessPointOrder": false,
+      "SellerOrderId": "114-5946282-8316232",
+      "PaymentMethod": "Other",
+      "IsBusinessOrder": false,
+      "PaymentMethodDetails": [
+        "Standard"
+      ],
+      "IsGlobalExpressEnabled": false,
+      "LastUpdateDate": "2026-12-09T22:41:41Z",
+      "ShipmentServiceLevelCategory": "Expedited"
+    },
+    {
+      "BuyerInfo": {},
+      "AmazonOrderId": "114-3000186-2447452",
+      "EarliestShipDate": "2026-12-10T07:59:59Z",
+      "SalesChannel": "Amazon.com",
+      "OrderStatus": "Shipped",
+      "NumberOfItemsShipped": 1,
+      "OrderType": "StandardOrder",
+      "IsPremiumOrder": false,
+      "IsPrime": false,
+      "FulfillmentChannel": "AFN",
+      "NumberOfItemsUnshipped": 0,
+      "HasRegulatedItems": false,
+      "IsReplacementOrder": "false",
+      "IsSoldByAB": false,
+      "LatestShipDate": "2026-12-10T07:59:59Z",
+      "ShipServiceLevel": "Expedited",
+      "IsISPU": false,
+      "MarketplaceId": "ATVPDKIKX0DER",
+      "PurchaseDate": "2026-12-09T22:30:35Z",
+      "ShippingAddress": {
+        "StateOrRegion": "TX",
+        "City": "COPPELL",
+        "CountryCode": "US"
+      },
+      "IsAccessPointOrder": false,
+      "SellerOrderId": "114-3000186-2447452",
+      "PaymentMethod": "Other",
+      "IsBusinessOrder": false,
+      "OrderTotal": {
+        "CurrencyCode": "USD",
+        "Amount": "74.69"
+      },
+      "PaymentMethodDetails": [
+        "Standard"
+      ],
+      "IsGlobalExpressEnabled": false,
+      "LastUpdateDate": "2026-12-10T11:29:49Z",
+      "ShipmentServiceLevelCategory": "Expedited"
+    },
+    {
+      "BuyerInfo": {},
+      "AmazonOrderId": "112-0720364-7292255",
+      "EarliestShipDate": "2026-12-10T07:59:59Z",
+      "SalesChannel": "Amazon.com",
+      "OrderStatus": "Canceled",
+      "NumberOfItemsShipped": 0,
+      "OrderType": "StandardOrder",
+      "IsPremiumOrder": false,
+      "IsPrime": false,
+      "FulfillmentChannel": "AFN",
+      "NumberOfItemsUnshipped": 0,
+      "HasRegulatedItems": false,
+      "IsReplacementOrder": "false",
+      "IsSoldByAB": false,
+      "LatestShipDate": "2026-12-10T07:59:59Z",
+      "ShipServiceLevel": "Expedited",
+      "IsISPU": false,
+      "MarketplaceId": "ATVPDKIKX0DER",
+      "PurchaseDate": "2026-12-10T00:45:53Z",
+      "IsAccessPointOrder": false,
+      "SellerOrderId": "112-0720364-7292255",
+      "PaymentMethod": "Other",
+      "IsBusinessOrder": false,
+      "PaymentMethodDetails": [
+        "Standard"
+      ],
+      "IsGlobalExpressEnabled": false,
+      "LastUpdateDate": "2026-12-10T00:46:14Z",
+      "ShipmentServiceLevelCategory": "Expedited"
+    },
+    {
+      "BuyerInfo": {},
+      "AmazonOrderId": "112-9801795-6653854",
+      "EarliestShipDate": "2026-12-10T07:59:59Z",
+      "SalesChannel": "Amazon.com",
+      "OrderStatus": "Pending",
+      "NumberOfItemsShipped": 0,
+      "OrderType": "StandardOrder",
+      "IsPremiumOrder": false,
+      "IsPrime": false,
+      "FulfillmentChannel": "AFN",
+      "NumberOfItemsUnshipped": 1,
+      "HasRegulatedItems": false,
+      "IsReplacementOrder": "false",
+      "IsSoldByAB": false,
+      "LatestShipDate": "2026-12-10T07:59:59Z",
+      "ShipServiceLevel": "Expedited",
+      "IsISPU": false,
+      "MarketplaceId": "ATVPDKIKX0DER",
+      "PurchaseDate": "2026-12-10T00:46:30Z",
+      "IsAccessPointOrder": false,
+      "SellerOrderId": "112-9801795-6653854",
+      "PaymentMethod": "Other",
+      "IsBusinessOrder": false,
+      "PaymentMethodDetails": [
+        "Standard"
+      ],
+      "IsGlobalExpressEnabled": false,
+      "LastUpdateDate": "2026-12-10T00:46:33Z",
+      "ShipmentServiceLevelCategory": "Expedited"
     }
   ],
   "predictions": [
@@ -3053,7 +3226,7 @@
       "revenuePerDay": 9.2,
       "avgPrice": 276,
       "daysRemaining": 300,
-      "orderByDate": "2027-09-05T19:43:56.372Z",
+      "orderByDate": "2027-09-06T12:11:23.038Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
@@ -3087,39 +3260,39 @@
       "fulfillableQty": 0,
       "inboundWorkingQty": 0,
       "fees": {
-        "totalFees": 16.03,
-        "referralFee": 9.04,
+        "totalFees": 15.19,
+        "referralFee": 8.2,
         "fbaFee": 6.99,
         "referralRate": 0.15,
-        "netAfterFees": 44.24,
-        "atPrice": 60.27
+        "netAfterFees": 39.49,
+        "atPrice": 54.68
       }
     },
     {
       "asin": "B0D94YYYG7",
       "sellerSku": "1N-OGY7-5MMW",
       "productName": "Mars Global Regolith Simulant MGS-1 – Martian Soil Simulant for Research, Hardware Testing, Rover Studies, ISRU Research, and Advanced Education (One Kilogram)",
-      "totalQuantity": 27,
-      "lastUpdatedTime": "2026-12-09T06:31:11Z",
-      "unitsSold30d": 17,
-      "revenue30d": 1024.65,
-      "velocity": 0.567,
-      "revenuePerDay": 34.16,
-      "avgPrice": 60.27,
-      "daysRemaining": 47,
-      "orderByDate": "2026-12-26T19:43:56.372Z",
-      "recommendedQty": 51,
-      "urgency": "ok",
+      "totalQuantity": 26,
+      "lastUpdatedTime": "2026-12-10T11:30:52Z",
+      "unitsSold30d": 20,
+      "revenue30d": 1093.65,
+      "velocity": 0.667,
+      "revenuePerDay": 36.46,
+      "avgPrice": 54.68,
+      "daysRemaining": 39,
+      "orderByDate": "2026-12-19T12:11:23.038Z",
+      "recommendedQty": 60,
+      "urgency": "warning",
       "discoverable": true,
-      "fulfillableQty": 25,
+      "fulfillableQty": 21,
       "inboundWorkingQty": 0,
       "fees": {
-        "totalFees": 16.03,
-        "referralFee": 9.04,
+        "totalFees": 15.19,
+        "referralFee": 8.2,
         "fbaFee": 6.99,
         "referralRate": 0.15,
-        "netAfterFees": 44.24,
-        "atPrice": 60.27
+        "netAfterFees": 39.49,
+        "atPrice": 54.68
       }
     },
     {
@@ -3134,7 +3307,7 @@
       "revenuePerDay": 36.8,
       "avgPrice": 220.8,
       "daysRemaining": 132,
-      "orderByDate": "2027-03-21T19:43:56.372Z",
+      "orderByDate": "2027-03-22T12:11:23.038Z",
       "recommendedQty": 15,
       "urgency": "ok",
       "discoverable": true,
@@ -3199,7 +3372,7 @@
       "revenuePerDay": 2.3,
       "avgPrice": 69,
       "daysRemaining": 150,
-      "orderByDate": "2027-04-08T19:43:56.372Z",
+      "orderByDate": "2027-04-09T12:11:23.038Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
@@ -3237,27 +3410,27 @@
       "asin": "B0FN8JN6JP",
       "sellerSku": "BB-E2EI-16S3",
       "productName": "Lunar Mare Engineering Grade Regolith Simulant LMS-1E – JSC-1A Successor Moon Soil Simulant for Research, Hardware Testing, Lunar Studies, and Engineering Projects (1, Kilogram) (LMS-1E)",
-      "totalQuantity": 19,
-      "lastUpdatedTime": "2026-12-09T02:50:03Z",
+      "totalQuantity": 18,
+      "lastUpdatedTime": "2026-12-09T20:15:55Z",
       "unitsSold30d": 6,
-      "revenue30d": 241.08,
+      "revenue30d": 290.08,
       "velocity": 0.2,
-      "revenuePerDay": 8.04,
-      "avgPrice": 40.18,
-      "daysRemaining": 95,
-      "orderByDate": "2027-02-12T19:43:56.372Z",
+      "revenuePerDay": 9.67,
+      "avgPrice": 48.35,
+      "daysRemaining": 90,
+      "orderByDate": "2027-02-08T12:11:23.038Z",
       "recommendedQty": 18,
       "urgency": "ok",
       "discoverable": true,
       "fulfillableQty": 18,
       "inboundWorkingQty": 0,
       "fees": {
-        "totalFees": 12.54,
-        "referralFee": 6.03,
+        "totalFees": 13.76,
+        "referralFee": 7.25,
         "fbaFee": 6.51,
-        "referralRate": 0.1501,
-        "netAfterFees": 27.64,
-        "atPrice": 40.18
+        "referralRate": 0.1499,
+        "netAfterFees": 34.59,
+        "atPrice": 48.35
       }
     },
     {
@@ -3265,18 +3438,18 @@
       "sellerSku": "FC-L4HM-QZ1N",
       "productName": "Lunar Simulated Soil Display Jars | Artemis and Apollo: The Moon in the Palm of Your Hand | Sealed Scientific Display for Collectors, Educators and Space Enthusiasts – Not a Toy",
       "totalQuantity": 10,
-      "lastUpdatedTime": "2026-12-06T15:50:10Z",
+      "lastUpdatedTime": "2026-12-10T05:04:48Z",
       "unitsSold30d": 2,
       "revenue30d": 84,
       "velocity": 0.067,
       "revenuePerDay": 2.8,
       "avgPrice": 42,
       "daysRemaining": 150,
-      "orderByDate": "2027-04-08T19:43:56.372Z",
+      "orderByDate": "2027-04-09T12:11:23.038Z",
       "recommendedQty": 6,
       "urgency": "ok",
       "discoverable": true,
-      "fulfillableQty": 10,
+      "fulfillableQty": 9,
       "inboundWorkingQty": 0,
       "fees": {
         "totalFees": 10.94,
@@ -3338,18 +3511,18 @@
       "sellerSku": "LC-M9RA-IUOW",
       "productName": "Lunar Highlands Regolith Simulant LHS-1 – High-Fidelity Moon Soil Simulant for Research, Hardware Testing, Rover Studies, and Geotechnical Studies (1, Kilogram)",
       "totalQuantity": 109,
-      "lastUpdatedTime": "2026-12-09T19:22:43Z",
+      "lastUpdatedTime": "2026-12-10T11:22:54Z",
       "unitsSold30d": 2,
       "revenue30d": 69,
       "velocity": 0.067,
       "revenuePerDay": 2.3,
       "avgPrice": 34.5,
       "daysRemaining": 1635,
-      "orderByDate": "2031-05-02T19:43:56.372Z",
+      "orderByDate": "2031-05-03T12:11:23.038Z",
       "recommendedQty": 6,
       "urgency": "ok",
       "discoverable": true,
-      "fulfillableQty": 60,
+      "fulfillableQty": 61,
       "inboundWorkingQty": 0,
       "fees": {
         "totalFees": 10.65,
@@ -3406,39 +3579,39 @@
       "fulfillableQty": 0,
       "inboundWorkingQty": 0,
       "fees": {
-        "totalFees": 13.5,
-        "referralFee": 6.78,
+        "totalFees": 13.14,
+        "referralFee": 6.42,
         "fbaFee": 6.72,
         "referralRate": 0.15,
-        "netAfterFees": 31.69,
-        "atPrice": 45.19
+        "netAfterFees": 29.67,
+        "atPrice": 42.81
       }
     },
     {
       "asin": "B0FM5NGXCW",
       "sellerSku": "LE-M9RA-IUOW",
       "productName": "Lunar Highlands Engineering Grade Regolith Simulant LHS-1E – Moon Soil Simulant for Rover Testing, Research, Hardware Testing, and Geotechnical Studies (1, Kilogram)",
-      "totalQuantity": 129,
-      "lastUpdatedTime": "2026-12-09T15:56:37Z",
-      "unitsSold30d": 18,
+      "totalQuantity": 128,
+      "lastUpdatedTime": "2026-12-10T10:15:30Z",
+      "unitsSold30d": 19,
       "revenue30d": 813.4,
-      "velocity": 0.6,
+      "velocity": 0.633,
       "revenuePerDay": 27.11,
-      "avgPrice": 45.19,
-      "daysRemaining": 215,
-      "orderByDate": "2027-06-12T19:43:56.372Z",
-      "recommendedQty": 54,
+      "avgPrice": 42.81,
+      "daysRemaining": 202,
+      "orderByDate": "2027-05-31T12:11:23.038Z",
+      "recommendedQty": 57,
       "urgency": "ok",
       "discoverable": true,
-      "fulfillableQty": 32,
+      "fulfillableQty": 48,
       "inboundWorkingQty": 0,
       "fees": {
-        "totalFees": 13.5,
-        "referralFee": 6.78,
+        "totalFees": 13.14,
+        "referralFee": 6.42,
         "fbaFee": 6.72,
         "referralRate": 0.15,
-        "netAfterFees": 31.69,
-        "atPrice": 45.19
+        "netAfterFees": 29.67,
+        "atPrice": 42.81
       }
     },
     {
@@ -3453,7 +3626,7 @@
       "revenuePerDay": 19.6,
       "avgPrice": 196,
       "daysRemaining": 130,
-      "orderByDate": "2027-03-19T19:43:56.372Z",
+      "orderByDate": "2027-03-20T12:11:23.038Z",
       "recommendedQty": 9,
       "urgency": "ok",
       "discoverable": true,
@@ -3530,18 +3703,18 @@
       "sellerSku": "WT-YT56-01YK",
       "productName": "Martian Simulated Soil Display Jars | Curiosity and Perseverance: Mars in the Palm of Your Hand | Sealed Scientific Display for Collectors, Educators and Space Enthusiasts – Not a Toy",
       "totalQuantity": 16,
-      "lastUpdatedTime": "2026-12-08T19:34:03Z",
+      "lastUpdatedTime": "2026-12-10T03:00:01Z",
       "unitsSold30d": 1,
       "revenue30d": 42,
       "velocity": 0.033,
       "revenuePerDay": 1.4,
       "avgPrice": 42,
       "daysRemaining": 480,
-      "orderByDate": "2028-03-03T19:43:56.372Z",
+      "orderByDate": "2028-03-04T12:11:23.038Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
-      "fulfillableQty": 16,
+      "fulfillableQty": 15,
       "inboundWorkingQty": 0,
       "fees": {
         "totalFees": 10.94,
@@ -3602,7 +3775,7 @@
       "revenuePerDay": 18.4,
       "avgPrice": 276,
       "daysRemaining": 270,
-      "orderByDate": "2027-08-06T19:43:56.372Z",
+      "orderByDate": "2027-08-07T12:11:23.038Z",
       "recommendedQty": 6,
       "urgency": "ok",
       "discoverable": true,
@@ -3636,12 +3809,12 @@
       "fulfillableQty": 0,
       "inboundWorkingQty": 0,
       "fees": {
-        "totalFees": 16.03,
-        "referralFee": 9.04,
+        "totalFees": 15.19,
+        "referralFee": 8.2,
         "fbaFee": 6.99,
         "referralRate": 0.15,
-        "netAfterFees": 44.24,
-        "atPrice": 60.27
+        "netAfterFees": 39.49,
+        "atPrice": 54.68
       }
     }
   ]
