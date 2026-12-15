@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-14T23:57:42.614Z",
+  "lastUpdated": "2026-12-15T18:19:28.927Z",
   "inventory": [
     {
       "asin": "B0HHFJ7PMW",
@@ -103,10 +103,10 @@
         "inboundShippedQuantity": 0,
         "inboundReceivingQuantity": 0,
         "reservedQuantity": {
-          "totalReservedQuantity": 2,
+          "totalReservedQuantity": 0,
           "pendingCustomerOrderQuantity": 0,
           "pendingTransshipmentQuantity": 0,
-          "fcProcessingQuantity": 2
+          "fcProcessingQuantity": 0
         },
         "researchingQuantity": {
           "totalResearchingQuantity": 0,
@@ -139,9 +139,9 @@
           "futureSupplyBuyableQuantity": 0
         }
       },
-      "lastUpdatedTime": "2026-12-14T18:52:23Z",
+      "lastUpdatedTime": "2026-12-14T23:57:44Z",
       "productName": "Mars Global Regolith Simulant MGS-1 – Martian Soil Simulant for Research, Hardware Testing, Rover Studies, ISRU Research, and Advanced Education (One Kilogram)",
-      "totalQuantity": 21,
+      "totalQuantity": 19,
       "stores": []
     },
     {
@@ -358,14 +358,14 @@
       "sellerSku": "B7-E2EI-16S3",
       "condition": "NewItem",
       "inventoryDetails": {
-        "fulfillableQuantity": 50,
+        "fulfillableQuantity": 40,
         "inboundWorkingQuantity": 0,
         "inboundShippedQuantity": 0,
         "inboundReceivingQuantity": 0,
         "reservedQuantity": {
-          "totalReservedQuantity": 0,
+          "totalReservedQuantity": 10,
           "pendingCustomerOrderQuantity": 0,
-          "pendingTransshipmentQuantity": 0,
+          "pendingTransshipmentQuantity": 10,
           "fcProcessingQuantity": 0
         },
         "researchingQuantity": {
@@ -399,7 +399,7 @@
           "futureSupplyBuyableQuantity": 0
         }
       },
-      "lastUpdatedTime": "2026-12-14T01:41:58Z",
+      "lastUpdatedTime": "2026-12-15T01:45:50Z",
       "productName": "Lunar Mare Regolith Simulant LMS-1 – Moon Soil Simulant for Research, Hardware Testing, Rover Studies, Lunar Surface Testing, and Advanced Education (1, Kilogram)",
       "totalQuantity": 50,
       "stores": []
@@ -592,14 +592,14 @@
       "sellerSku": "LC-M9RA-IUOW",
       "condition": "NewItem",
       "inventoryDetails": {
-        "fulfillableQuantity": 96,
+        "fulfillableQuantity": 102,
         "inboundWorkingQuantity": 0,
         "inboundShippedQuantity": 0,
         "inboundReceivingQuantity": 0,
         "reservedQuantity": {
-          "totalReservedQuantity": 12,
+          "totalReservedQuantity": 6,
           "pendingCustomerOrderQuantity": 0,
-          "pendingTransshipmentQuantity": 12,
+          "pendingTransshipmentQuantity": 6,
           "fcProcessingQuantity": 0
         },
         "researchingQuantity": {
@@ -633,7 +633,7 @@
           "futureSupplyBuyableQuantity": 15
         }
       },
-      "lastUpdatedTime": "2026-12-14T19:43:52Z",
+      "lastUpdatedTime": "2026-12-15T16:52:02Z",
       "productName": "Lunar Highlands Regolith Simulant LHS-1 – High-Fidelity Moon Soil Simulant for Research, Hardware Testing, Rover Studies, and Geotechnical Studies (1, Kilogram)",
       "totalQuantity": 108,
       "stores": []
@@ -722,15 +722,15 @@
       "sellerSku": "LE-M9RA-IUOW",
       "condition": "NewItem",
       "inventoryDetails": {
-        "fulfillableQuantity": 46,
+        "fulfillableQuantity": 61,
         "inboundWorkingQuantity": 0,
         "inboundShippedQuantity": 0,
         "inboundReceivingQuantity": 0,
         "reservedQuantity": {
-          "totalReservedQuantity": 83,
-          "pendingCustomerOrderQuantity": 2,
-          "pendingTransshipmentQuantity": 80,
-          "fcProcessingQuantity": 1
+          "totalReservedQuantity": 68,
+          "pendingCustomerOrderQuantity": 1,
+          "pendingTransshipmentQuantity": 64,
+          "fcProcessingQuantity": 3
         },
         "researchingQuantity": {
           "totalResearchingQuantity": 0,
@@ -763,7 +763,7 @@
           "futureSupplyBuyableQuantity": 32
         }
       },
-      "lastUpdatedTime": "2026-12-14T23:50:22Z",
+      "lastUpdatedTime": "2026-12-15T17:33:36Z",
       "productName": "Lunar Highlands Engineering Grade Regolith Simulant LHS-1E – Moon Soil Simulant for Rover Testing, Research, Hardware Testing, and Geotechnical Studies (1, Kilogram)",
       "totalQuantity": 129,
       "stores": []
@@ -1166,7 +1166,7 @@
           "futureSupplyBuyableQuantity": 0
         }
       },
-      "lastUpdatedTime": "2026-12-06T02:39:52Z",
+      "lastUpdatedTime": "2026-12-15T11:36:27Z",
       "productName": "Lunar Highlands Regolith Simulant LHS-1 – Moon Soil Simulant for Rover Testing, Research, Hardware Testing, and Geotechnical Studies (Five Kilograms)",
       "totalQuantity": 18,
       "stores": []
@@ -2803,7 +2803,7 @@
         "Invoice"
       ],
       "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-12-14T17:45:38Z",
+      "LastUpdateDate": "2026-12-15T12:44:44Z",
       "ShipmentServiceLevelCategory": "Expedited"
     },
     {
@@ -3127,7 +3127,7 @@
         "Standard"
       ],
       "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-12-14T23:57:11Z",
+      "LastUpdateDate": "2026-12-15T00:41:06Z",
       "ShipmentServiceLevelCategory": "Expedited"
     }
   ],
@@ -3144,7 +3144,7 @@
       "revenuePerDay": 9.2,
       "avgPrice": 276,
       "daysRemaining": 300,
-      "orderByDate": "2027-09-10T23:57:42.288Z",
+      "orderByDate": "2027-09-11T18:19:28.587Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
@@ -3190,17 +3190,17 @@
       "asin": "B0D94YYYG7",
       "sellerSku": "1N-OGY7-5MMW",
       "productName": "Mars Global Regolith Simulant MGS-1 – Martian Soil Simulant for Research, Hardware Testing, Rover Studies, ISRU Research, and Advanced Education (One Kilogram)",
-      "totalQuantity": 21,
-      "lastUpdatedTime": "2026-12-14T18:52:23Z",
+      "totalQuantity": 19,
+      "lastUpdatedTime": "2026-12-14T23:57:44Z",
       "unitsSold30d": 20,
       "revenue30d": 1366.2,
       "velocity": 0.667,
       "revenuePerDay": 45.54,
       "avgPrice": 68.31,
-      "daysRemaining": 31,
-      "orderByDate": "2026-12-15T23:57:42.288Z",
+      "daysRemaining": 28,
+      "orderByDate": "2026-12-13T18:19:28.588Z",
       "recommendedQty": 60,
-      "urgency": "warning",
+      "urgency": "urgent",
       "discoverable": true,
       "fulfillableQty": 19,
       "inboundWorkingQty": 0,
@@ -3225,7 +3225,7 @@
       "revenuePerDay": 46,
       "avgPrice": 276,
       "daysRemaining": 126,
-      "orderByDate": "2027-03-20T23:57:42.288Z",
+      "orderByDate": "2027-03-21T18:19:28.588Z",
       "recommendedQty": 15,
       "urgency": "ok",
       "discoverable": true,
@@ -3290,7 +3290,7 @@
       "revenuePerDay": 2.3,
       "avgPrice": 69,
       "daysRemaining": 150,
-      "orderByDate": "2027-04-13T23:57:42.288Z",
+      "orderByDate": "2027-04-14T18:19:28.588Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
@@ -3310,7 +3310,7 @@
       "sellerSku": "B7-E2EI-16S3",
       "productName": "Lunar Mare Regolith Simulant LMS-1 – Moon Soil Simulant for Research, Hardware Testing, Rover Studies, Lunar Surface Testing, and Advanced Education (1, Kilogram)",
       "totalQuantity": 50,
-      "lastUpdatedTime": "2026-12-14T01:41:58Z",
+      "lastUpdatedTime": "2026-12-15T01:45:50Z",
       "unitsSold30d": 0,
       "revenue30d": 0,
       "velocity": 0,
@@ -3321,7 +3321,7 @@
       "recommendedQty": null,
       "urgency": "no-sales",
       "discoverable": true,
-      "fulfillableQty": 50,
+      "fulfillableQty": 40,
       "inboundWorkingQty": 0
     },
     {
@@ -3336,7 +3336,7 @@
       "revenuePerDay": 8.1,
       "avgPrice": 48.61,
       "daysRemaining": 102,
-      "orderByDate": "2027-02-24T23:57:42.288Z",
+      "orderByDate": "2027-02-25T18:19:28.588Z",
       "recommendedQty": 15,
       "urgency": "ok",
       "discoverable": true,
@@ -3363,7 +3363,7 @@
       "revenuePerDay": 2.8,
       "avgPrice": 42,
       "daysRemaining": 135,
-      "orderByDate": "2027-03-29T23:57:42.288Z",
+      "orderByDate": "2027-03-30T18:19:28.588Z",
       "recommendedQty": 6,
       "urgency": "ok",
       "discoverable": true,
@@ -3429,18 +3429,18 @@
       "sellerSku": "LC-M9RA-IUOW",
       "productName": "Lunar Highlands Regolith Simulant LHS-1 – High-Fidelity Moon Soil Simulant for Research, Hardware Testing, Rover Studies, and Geotechnical Studies (1, Kilogram)",
       "totalQuantity": 108,
-      "lastUpdatedTime": "2026-12-14T19:43:52Z",
+      "lastUpdatedTime": "2026-12-15T16:52:02Z",
       "unitsSold30d": 2,
       "revenue30d": 138,
       "velocity": 0.067,
       "revenuePerDay": 4.6,
       "avgPrice": 69,
       "daysRemaining": 1620,
-      "orderByDate": "2031-04-22T23:57:42.288Z",
+      "orderByDate": "2031-04-23T18:19:28.588Z",
       "recommendedQty": 6,
       "urgency": "ok",
       "discoverable": true,
-      "fulfillableQty": 96,
+      "fulfillableQty": 102,
       "inboundWorkingQty": 0,
       "fees": {
         "totalFees": 15.27,
@@ -3510,18 +3510,18 @@
       "sellerSku": "LE-M9RA-IUOW",
       "productName": "Lunar Highlands Engineering Grade Regolith Simulant LHS-1E – Moon Soil Simulant for Rover Testing, Research, Hardware Testing, and Geotechnical Studies (1, Kilogram)",
       "totalQuantity": 129,
-      "lastUpdatedTime": "2026-12-14T23:50:22Z",
+      "lastUpdatedTime": "2026-12-15T17:33:36Z",
       "unitsSold30d": 20,
       "revenue30d": 666.4,
       "velocity": 0.667,
       "revenuePerDay": 22.21,
       "avgPrice": 33.32,
       "daysRemaining": 193,
-      "orderByDate": "2027-05-26T23:57:42.288Z",
+      "orderByDate": "2027-05-27T18:19:28.588Z",
       "recommendedQty": 60,
       "urgency": "ok",
       "discoverable": true,
-      "fulfillableQty": 46,
+      "fulfillableQty": 61,
       "inboundWorkingQty": 0,
       "fees": {
         "totalFees": 11.72,
@@ -3544,7 +3544,7 @@
       "revenuePerDay": 19.6,
       "avgPrice": 196,
       "daysRemaining": 130,
-      "orderByDate": "2027-03-24T23:57:42.288Z",
+      "orderByDate": "2027-03-25T18:19:28.588Z",
       "recommendedQty": 9,
       "urgency": "ok",
       "discoverable": true,
@@ -3628,7 +3628,7 @@
       "revenuePerDay": 1.4,
       "avgPrice": 42,
       "daysRemaining": 450,
-      "orderByDate": "2028-02-07T23:57:42.288Z",
+      "orderByDate": "2028-02-08T18:19:28.588Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
@@ -3686,14 +3686,14 @@
       "sellerSku": "Y4-I0WQ-45K9",
       "productName": "Lunar Highlands Regolith Simulant LHS-1 – Moon Soil Simulant for Rover Testing, Research, Hardware Testing, and Geotechnical Studies (Five Kilograms)",
       "totalQuantity": 18,
-      "lastUpdatedTime": "2026-12-06T02:39:52Z",
+      "lastUpdatedTime": "2026-12-15T11:36:27Z",
       "unitsSold30d": 2,
       "revenue30d": 552,
       "velocity": 0.067,
       "revenuePerDay": 18.4,
       "avgPrice": 276,
       "daysRemaining": 270,
-      "orderByDate": "2027-08-11T23:57:42.288Z",
+      "orderByDate": "2027-08-12T18:19:28.588Z",
       "recommendedQty": 6,
       "urgency": "ok",
       "discoverable": true,
