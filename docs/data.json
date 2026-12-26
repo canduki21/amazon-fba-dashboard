@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-26T12:09:41.871Z",
+  "lastUpdated": "2026-12-26T21:14:10.381Z",
   "inventory": [
     {
       "asin": "B0HHFJ7PMW",
@@ -415,17 +415,17 @@
         "inboundShippedQuantity": 0,
         "inboundReceivingQuantity": 0,
         "reservedQuantity": {
-          "totalReservedQuantity": 2,
+          "totalReservedQuantity": 1,
           "pendingCustomerOrderQuantity": 0,
           "pendingTransshipmentQuantity": 0,
-          "fcProcessingQuantity": 2
+          "fcProcessingQuantity": 1
         },
         "researchingQuantity": {
-          "totalResearchingQuantity": 0,
+          "totalResearchingQuantity": 1,
           "researchingQuantityBreakdown": [
             {
               "name": "researchingQuantityInShortTerm",
-              "quantity": 0
+              "quantity": 1
             },
             {
               "name": "researchingQuantityInMidTerm",
@@ -451,9 +451,9 @@
           "futureSupplyBuyableQuantity": 12
         }
       },
-      "lastUpdatedTime": "2026-12-24T19:38:33Z",
+      "lastUpdatedTime": "2026-12-26T19:21:20Z",
       "productName": "Lunar Mare Engineering Grade Regolith Simulant LMS-1E – JSC-1A Successor Moon Soil Simulant for Research, Hardware Testing, Lunar Studies, and Engineering Projects (1, Kilogram) (LMS-1E)",
-      "totalQuantity": 16,
+      "totalQuantity": 15,
       "stores": []
     },
     {
@@ -763,7 +763,7 @@
           "futureSupplyBuyableQuantity": 0
         }
       },
-      "lastUpdatedTime": "2026-12-24T16:51:43Z",
+      "lastUpdatedTime": "2026-12-26T20:18:02Z",
       "productName": "Lunar Highlands Engineering Grade Regolith Simulant LHS-1E – Moon Soil Simulant for Rover Testing, Research, Hardware Testing, and Geotechnical Studies (1, Kilogram)",
       "totalQuantity": 106,
       "stores": []
@@ -922,10 +922,10 @@
         "inboundShippedQuantity": 0,
         "inboundReceivingQuantity": 0,
         "reservedQuantity": {
-          "totalReservedQuantity": 1,
+          "totalReservedQuantity": 0,
           "pendingCustomerOrderQuantity": 0,
           "pendingTransshipmentQuantity": 0,
-          "fcProcessingQuantity": 1
+          "fcProcessingQuantity": 0
         },
         "researchingQuantity": {
           "totalResearchingQuantity": 0,
@@ -958,9 +958,9 @@
           "futureSupplyBuyableQuantity": 0
         }
       },
-      "lastUpdatedTime": "2026-12-23T23:31:59Z",
+      "lastUpdatedTime": "2026-12-26T17:56:29Z",
       "productName": "Jezero Delta Simulant (JEZ 1), Mars Soil Simulant and Martian Regolith Analog from the Perseverance Jezero Landing Site, for Laboratory Research and Hardware Testing",
-      "totalQuantity": 3,
+      "totalQuantity": 2,
       "stores": []
     },
     {
@@ -3191,13 +3191,13 @@
       "AmazonOrderId": "113-3993700-8568231",
       "EarliestShipDate": "2026-12-27T07:59:59Z",
       "SalesChannel": "Amazon.com",
-      "OrderStatus": "Pending",
-      "NumberOfItemsShipped": 0,
+      "OrderStatus": "Shipped",
+      "NumberOfItemsShipped": 1,
       "OrderType": "StandardOrder",
       "IsPremiumOrder": false,
       "IsPrime": false,
       "FulfillmentChannel": "AFN",
-      "NumberOfItemsUnshipped": 1,
+      "NumberOfItemsUnshipped": 0,
       "HasRegulatedItems": false,
       "IsReplacementOrder": "false",
       "IsSoldByAB": false,
@@ -3206,15 +3206,24 @@
       "IsISPU": false,
       "MarketplaceId": "ATVPDKIKX0DER",
       "PurchaseDate": "2026-12-23T05:34:47Z",
+      "ShippingAddress": {
+        "StateOrRegion": "AZ",
+        "City": "GILBERT",
+        "CountryCode": "US"
+      },
       "IsAccessPointOrder": false,
       "SellerOrderId": "113-3993700-8568231",
       "PaymentMethod": "Other",
       "IsBusinessOrder": false,
+      "OrderTotal": {
+        "CurrencyCode": "USD",
+        "Amount": "74.73"
+      },
       "PaymentMethodDetails": [
         "Standard"
       ],
       "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-12-23T05:34:50Z",
+      "LastUpdateDate": "2026-12-26T17:56:05Z",
       "ShipmentServiceLevelCategory": "Expedited"
     },
     {
@@ -3374,7 +3383,7 @@
       "revenuePerDay": 36.34,
       "avgPrice": 64.13,
       "daysRemaining": 65,
-      "orderByDate": "2027-01-30T12:09:41.444Z",
+      "orderByDate": "2027-01-30T21:14:09.942Z",
       "recommendedQty": 51,
       "urgency": "ok",
       "discoverable": true,
@@ -3401,7 +3410,7 @@
       "revenuePerDay": 46,
       "avgPrice": 276,
       "daysRemaining": 120,
-      "orderByDate": "2027-03-26T12:09:41.444Z",
+      "orderByDate": "2027-03-26T21:14:09.942Z",
       "recommendedQty": 15,
       "urgency": "ok",
       "discoverable": true,
@@ -3485,7 +3494,7 @@
       "revenuePerDay": 4.6,
       "avgPrice": 69,
       "daysRemaining": 720,
-      "orderByDate": "2028-11-15T12:09:41.444Z",
+      "orderByDate": "2028-11-15T21:14:09.942Z",
       "recommendedQty": 6,
       "urgency": "ok",
       "discoverable": true,
@@ -3504,15 +3513,15 @@
       "asin": "B0FN8JN6JP",
       "sellerSku": "BB-E2EI-16S3",
       "productName": "Lunar Mare Engineering Grade Regolith Simulant LMS-1E – JSC-1A Successor Moon Soil Simulant for Research, Hardware Testing, Lunar Studies, and Engineering Projects (1, Kilogram) (LMS-1E)",
-      "totalQuantity": 16,
-      "lastUpdatedTime": "2026-12-24T19:38:33Z",
+      "totalQuantity": 15,
+      "lastUpdatedTime": "2026-12-26T19:21:20Z",
       "unitsSold30d": 6,
       "revenue30d": 292.04,
       "velocity": 0.2,
       "revenuePerDay": 9.73,
       "avgPrice": 48.67,
-      "daysRemaining": 80,
-      "orderByDate": "2027-02-14T12:09:41.444Z",
+      "daysRemaining": 75,
+      "orderByDate": "2027-02-09T21:14:09.942Z",
       "recommendedQty": 18,
       "urgency": "ok",
       "discoverable": true,
@@ -3539,7 +3548,7 @@
       "revenuePerDay": 2.8,
       "avgPrice": 42,
       "daysRemaining": 135,
-      "orderByDate": "2027-04-10T12:09:41.444Z",
+      "orderByDate": "2027-04-10T21:14:09.942Z",
       "recommendedQty": 6,
       "urgency": "ok",
       "discoverable": true,
@@ -3612,7 +3621,7 @@
       "revenuePerDay": 13.8,
       "avgPrice": 69,
       "daysRemaining": 505,
-      "orderByDate": "2028-04-14T12:09:41.444Z",
+      "orderByDate": "2028-04-14T21:14:09.942Z",
       "recommendedQty": 18,
       "urgency": "ok",
       "discoverable": true,
@@ -3686,14 +3695,14 @@
       "sellerSku": "LE-M9RA-IUOW",
       "productName": "Lunar Highlands Engineering Grade Regolith Simulant LHS-1E – Moon Soil Simulant for Rover Testing, Research, Hardware Testing, and Geotechnical Studies (1, Kilogram)",
       "totalQuantity": 106,
-      "lastUpdatedTime": "2026-12-24T16:51:43Z",
+      "lastUpdatedTime": "2026-12-26T20:18:02Z",
       "unitsSold30d": 16,
       "revenue30d": 624.75,
       "velocity": 0.533,
       "revenuePerDay": 20.82,
       "avgPrice": 39.05,
       "daysRemaining": 198,
-      "orderByDate": "2027-06-12T12:09:41.444Z",
+      "orderByDate": "2027-06-12T21:14:09.942Z",
       "recommendedQty": 48,
       "urgency": "ok",
       "discoverable": true,
@@ -3720,7 +3729,7 @@
       "revenuePerDay": 19.6,
       "avgPrice": 196,
       "daysRemaining": 130,
-      "orderByDate": "2027-04-05T12:09:41.444Z",
+      "orderByDate": "2027-04-05T21:14:09.942Z",
       "recommendedQty": 9,
       "urgency": "ok",
       "discoverable": true,
@@ -3777,27 +3786,27 @@
       "asin": "B0GPK3NCFR",
       "sellerSku": "VM-8X3M-SECN",
       "productName": "Jezero Delta Simulant (JEZ 1), Mars Soil Simulant and Martian Regolith Analog from the Perseverance Jezero Landing Site, for Laboratory Research and Hardware Testing",
-      "totalQuantity": 3,
-      "lastUpdatedTime": "2026-12-23T23:31:59Z",
+      "totalQuantity": 2,
+      "lastUpdatedTime": "2026-12-26T17:56:29Z",
       "unitsSold30d": 2,
-      "revenue30d": 69,
+      "revenue30d": 138,
       "velocity": 0.067,
-      "revenuePerDay": 2.3,
-      "avgPrice": 34.5,
-      "daysRemaining": 45,
-      "orderByDate": "2027-01-10T12:09:41.444Z",
+      "revenuePerDay": 4.6,
+      "avgPrice": 69,
+      "daysRemaining": 30,
+      "orderByDate": "2026-12-26T21:14:09.942Z",
       "recommendedQty": 6,
-      "urgency": "ok",
+      "urgency": "urgent",
       "discoverable": true,
       "fulfillableQty": 2,
       "inboundWorkingQty": 0,
       "fees": {
-        "totalFees": 11.69,
-        "referralFee": 5.18,
-        "fbaFee": 6.51,
-        "referralRate": 0.1501,
-        "netAfterFees": 22.81,
-        "atPrice": 34.5
+        "totalFees": 17.13,
+        "referralFee": 10.35,
+        "fbaFee": 6.78,
+        "referralRate": 0.15,
+        "netAfterFees": 51.87,
+        "atPrice": 69
       }
     },
     {
@@ -3812,7 +3821,7 @@
       "revenuePerDay": 1.4,
       "avgPrice": 21,
       "daysRemaining": 225,
-      "orderByDate": "2027-07-09T12:09:41.444Z",
+      "orderByDate": "2027-07-09T21:14:09.942Z",
       "recommendedQty": 6,
       "urgency": "ok",
       "discoverable": true,
@@ -3877,7 +3886,7 @@
       "revenuePerDay": 9.2,
       "avgPrice": 276,
       "daysRemaining": 540,
-      "orderByDate": "2028-05-19T12:09:41.444Z",
+      "orderByDate": "2028-05-19T21:14:09.942Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
