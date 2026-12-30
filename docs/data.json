@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T13:26:29.206Z",
+  "lastUpdated": "2026-12-30T23:06:54.857Z",
   "inventory": [
     {
       "asin": "B0HHFJ7PMW",
@@ -592,7 +592,7 @@
       "sellerSku": "LC-M9RA-IUOW",
       "condition": "NewItem",
       "inventoryDetails": {
-        "fulfillableQuantity": 103,
+        "fulfillableQuantity": 104,
         "inboundWorkingQuantity": 0,
         "inboundShippedQuantity": 0,
         "inboundReceivingQuantity": 0,
@@ -633,9 +633,9 @@
           "futureSupplyBuyableQuantity": 15
         }
       },
-      "lastUpdatedTime": "2026-12-28T02:52:43Z",
+      "lastUpdatedTime": "2026-12-30T18:25:43Z",
       "productName": "Lunar Highlands Regolith Simulant LHS-1 – High-Fidelity Moon Soil Simulant for Research, Hardware Testing, Rover Studies, and Geotechnical Studies (1, Kilogram)",
-      "totalQuantity": 103,
+      "totalQuantity": 104,
       "stores": []
     },
     {
@@ -974,10 +974,10 @@
         "inboundShippedQuantity": 0,
         "inboundReceivingQuantity": 0,
         "reservedQuantity": {
-          "totalReservedQuantity": 1,
+          "totalReservedQuantity": 0,
           "pendingCustomerOrderQuantity": 0,
           "pendingTransshipmentQuantity": 0,
-          "fcProcessingQuantity": 1
+          "fcProcessingQuantity": 0
         },
         "researchingQuantity": {
           "totalResearchingQuantity": 0,
@@ -1010,9 +1010,9 @@
           "futureSupplyBuyableQuantity": 0
         }
       },
-      "lastUpdatedTime": "2026-12-29T23:14:39Z",
+      "lastUpdatedTime": "2026-12-30T14:21:11Z",
       "productName": "Martian Simulated Soil Display Jars | Curiosity and Perseverance: Mars in the Palm of Your Hand | Sealed Scientific Display for Collectors, Educators and Space Enthusiasts – Not a Toy",
-      "totalQuantity": 15,
+      "totalQuantity": 14,
       "stores": []
     },
     {
@@ -1212,87 +1212,6 @@
     }
   ],
   "orders": [
-    {
-      "BuyerInfo": {},
-      "AmazonOrderId": "114-3691765-4214643",
-      "EarliestShipDate": "2026-12-02T07:59:59Z",
-      "SalesChannel": "Amazon.com",
-      "OrderStatus": "Shipped",
-      "NumberOfItemsShipped": 2,
-      "OrderType": "StandardOrder",
-      "IsPremiumOrder": false,
-      "IsPrime": false,
-      "FulfillmentChannel": "AFN",
-      "NumberOfItemsUnshipped": 0,
-      "HasRegulatedItems": false,
-      "IsReplacementOrder": "false",
-      "IsSoldByAB": false,
-      "LatestShipDate": "2026-12-02T07:59:59Z",
-      "ShipServiceLevel": "Expedited",
-      "IsISPU": false,
-      "MarketplaceId": "ATVPDKIKX0DER",
-      "PurchaseDate": "2026-11-30T17:27:51Z",
-      "ShippingAddress": {
-        "StateOrRegion": "CA",
-        "City": "SANTA BARBARA",
-        "CountryCode": "US"
-      },
-      "IsAccessPointOrder": false,
-      "SellerOrderId": "114-3691765-4214643",
-      "PaymentMethod": "Other",
-      "IsBusinessOrder": false,
-      "OrderTotal": {
-        "CurrencyCode": "USD",
-        "Amount": "148.70"
-      },
-      "PaymentMethodDetails": [
-        "Standard"
-      ],
-      "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-12-02T04:10:24Z",
-      "ShipmentServiceLevelCategory": "Expedited"
-    },
-    {
-      "BuyerInfo": {},
-      "AmazonOrderId": "113-2915623-5225811",
-      "EarliestShipDate": "2026-12-02T07:59:59Z",
-      "SalesChannel": "Amazon.com",
-      "OrderStatus": "Shipped",
-      "NumberOfItemsShipped": 3,
-      "OrderType": "StandardOrder",
-      "IsPremiumOrder": false,
-      "IsPrime": false,
-      "FulfillmentChannel": "AFN",
-      "NumberOfItemsUnshipped": 0,
-      "HasRegulatedItems": false,
-      "IsReplacementOrder": "false",
-      "IsSoldByAB": false,
-      "LatestShipDate": "2026-12-02T07:59:59Z",
-      "ShipServiceLevel": "Expedited",
-      "IsISPU": false,
-      "MarketplaceId": "ATVPDKIKX0DER",
-      "PurchaseDate": "2026-11-30T18:46:56Z",
-      "ShippingAddress": {
-        "StateOrRegion": "NY",
-        "CompanyName": "Columbia University",
-        "City": "New York",
-        "CountryCode": "US"
-      },
-      "IsAccessPointOrder": false,
-      "SellerOrderId": "113-2915623-5225811",
-      "PaymentMethod": "Other",
-      "IsBusinessOrder": true,
-      "OrderTotal": {
-        "CurrencyCode": "USD",
-        "Amount": "588.00"
-      },
-      "PaymentMethodDetails": [
-        "Invoice"
-      ],
-      "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-12-05T19:43:17Z",
-      "ShipmentServiceLevelCategory": "Expedited"
-    },
     {
       "BuyerInfo": {},
       "AmazonOrderId": "112-3835811-1213847",
@@ -3154,13 +3073,13 @@
       "AmazonOrderId": "114-8129270-6882653",
       "EarliestShipDate": "2026-12-25T07:59:59Z",
       "SalesChannel": "Amazon.com",
-      "OrderStatus": "Pending",
-      "NumberOfItemsShipped": 0,
+      "OrderStatus": "Shipped",
+      "NumberOfItemsShipped": 1,
       "OrderType": "StandardOrder",
       "IsPremiumOrder": false,
       "IsPrime": false,
       "FulfillmentChannel": "AFN",
-      "NumberOfItemsUnshipped": 1,
+      "NumberOfItemsUnshipped": 0,
       "HasRegulatedItems": false,
       "IsReplacementOrder": "false",
       "IsSoldByAB": false,
@@ -3169,12 +3088,22 @@
       "IsISPU": false,
       "MarketplaceId": "ATVPDKIKX0DER",
       "PurchaseDate": "2026-12-25T02:19:17Z",
+      "ShippingAddress": {
+        "StateOrRegion": "LA",
+        "City": "SHREVEPORT",
+        "CountryCode": "US",
+        "County": "CADDO"
+      },
       "IsAccessPointOrder": false,
       "SellerOrderId": "114-8129270-6882653",
       "PaymentMethod": "Other",
       "IsBusinessOrder": false,
+      "OrderTotal": {
+        "CurrencyCode": "USD",
+        "Amount": "42.00"
+      },
       "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-12-25T02:20:19Z",
+      "LastUpdateDate": "2026-12-30T14:33:14Z",
       "ShipmentServiceLevelCategory": "SecondDay"
     },
     {
@@ -3297,12 +3226,12 @@
       "fulfillableQty": 0,
       "inboundWorkingQty": 0,
       "fees": {
-        "totalFees": 17.19,
-        "referralFee": 10.2,
+        "totalFees": 17.17,
+        "referralFee": 10.18,
         "fbaFee": 6.99,
         "referralRate": 0.15,
-        "netAfterFees": 50.8,
-        "atPrice": 67.99
+        "netAfterFees": 50.68,
+        "atPrice": 67.85
       }
     },
     {
@@ -3311,25 +3240,25 @@
       "productName": "Mars Global Regolith Simulant MGS-1 – Martian Soil Simulant for Research, Hardware Testing, Rover Studies, ISRU Research, and Advanced Education (One Kilogram)",
       "totalQuantity": 33,
       "lastUpdatedTime": "2026-12-30T11:57:41Z",
-      "unitsSold30d": 17,
-      "revenue30d": 1155.75,
-      "velocity": 0.567,
-      "revenuePerDay": 38.52,
-      "avgPrice": 67.99,
-      "daysRemaining": 58,
-      "orderByDate": "2027-01-27T13:26:28.934Z",
-      "recommendedQty": 51,
+      "unitsSold30d": 15,
+      "revenue30d": 1017.75,
+      "velocity": 0.5,
+      "revenuePerDay": 33.92,
+      "avgPrice": 67.85,
+      "daysRemaining": 66,
+      "orderByDate": "2027-02-04T23:06:54.523Z",
+      "recommendedQty": 45,
       "urgency": "ok",
       "discoverable": true,
       "fulfillableQty": 33,
       "inboundWorkingQty": 0,
       "fees": {
-        "totalFees": 17.19,
-        "referralFee": 10.2,
+        "totalFees": 17.17,
+        "referralFee": 10.18,
         "fbaFee": 6.99,
         "referralRate": 0.15,
-        "netAfterFees": 50.8,
-        "atPrice": 67.99
+        "netAfterFees": 50.68,
+        "atPrice": 67.85
       }
     },
     {
@@ -3344,7 +3273,7 @@
       "revenuePerDay": 36.8,
       "avgPrice": 276,
       "daysRemaining": 150,
-      "orderByDate": "2027-04-29T13:26:28.934Z",
+      "orderByDate": "2027-04-29T23:06:54.523Z",
       "recommendedQty": 12,
       "urgency": "ok",
       "discoverable": true,
@@ -3428,7 +3357,7 @@
       "revenuePerDay": 4.6,
       "avgPrice": 69,
       "daysRemaining": 720,
-      "orderByDate": "2028-11-19T13:26:28.934Z",
+      "orderByDate": "2028-11-19T23:06:54.523Z",
       "recommendedQty": 6,
       "urgency": "ok",
       "discoverable": true,
@@ -3455,7 +3384,7 @@
       "revenuePerDay": 9.73,
       "avgPrice": 48.67,
       "daysRemaining": 75,
-      "orderByDate": "2027-02-13T13:26:28.934Z",
+      "orderByDate": "2027-02-13T23:06:54.523Z",
       "recommendedQty": 18,
       "urgency": "ok",
       "discoverable": true,
@@ -3482,7 +3411,7 @@
       "revenuePerDay": 1.4,
       "avgPrice": 42,
       "daysRemaining": 270,
-      "orderByDate": "2027-08-27T13:26:28.934Z",
+      "orderByDate": "2027-08-27T23:06:54.523Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
@@ -3547,19 +3476,19 @@
       "asin": "B0D6WZPZJV",
       "sellerSku": "LC-M9RA-IUOW",
       "productName": "Lunar Highlands Regolith Simulant LHS-1 – High-Fidelity Moon Soil Simulant for Research, Hardware Testing, Rover Studies, and Geotechnical Studies (1, Kilogram)",
-      "totalQuantity": 103,
-      "lastUpdatedTime": "2026-12-28T02:52:43Z",
+      "totalQuantity": 104,
+      "lastUpdatedTime": "2026-12-30T18:25:43Z",
       "unitsSold30d": 6,
       "revenue30d": 414,
       "velocity": 0.2,
       "revenuePerDay": 13.8,
       "avgPrice": 69,
-      "daysRemaining": 515,
-      "orderByDate": "2028-04-28T13:26:28.934Z",
+      "daysRemaining": 520,
+      "orderByDate": "2028-05-03T23:06:54.523Z",
       "recommendedQty": 18,
       "urgency": "ok",
       "discoverable": true,
-      "fulfillableQty": 103,
+      "fulfillableQty": 104,
       "inboundWorkingQty": 0,
       "fees": {
         "totalFees": 15.27,
@@ -3636,7 +3565,7 @@
       "revenuePerDay": 20.82,
       "avgPrice": 39.05,
       "daysRemaining": 232,
-      "orderByDate": "2027-07-20T13:26:28.934Z",
+      "orderByDate": "2027-07-20T23:06:54.523Z",
       "recommendedQty": 48,
       "urgency": "ok",
       "discoverable": true,
@@ -3657,26 +3586,18 @@
       "productName": "Lunar Highlands Engineering Grade Regolith Simulant LHS-1E – Moon Soil Simulant for Rover Testing, Research, Hardware Testing, and Geotechnical Studies (Five Kilograms)",
       "totalQuantity": 13,
       "lastUpdatedTime": "2026-12-14T17:34:19Z",
-      "unitsSold30d": 3,
-      "revenue30d": 588,
-      "velocity": 0.1,
-      "revenuePerDay": 19.6,
-      "avgPrice": 196,
-      "daysRemaining": 130,
-      "orderByDate": "2027-04-09T13:26:28.934Z",
-      "recommendedQty": 9,
-      "urgency": "ok",
+      "unitsSold30d": 0,
+      "revenue30d": 0,
+      "velocity": 0,
+      "revenuePerDay": 0,
+      "avgPrice": null,
+      "daysRemaining": null,
+      "orderByDate": null,
+      "recommendedQty": null,
+      "urgency": "no-sales",
       "discoverable": true,
       "fulfillableQty": 13,
-      "inboundWorkingQty": 0,
-      "fees": {
-        "totalFees": 40.17,
-        "referralFee": 29.4,
-        "fbaFee": 10.77,
-        "referralRate": 0.15,
-        "netAfterFees": 155.83,
-        "atPrice": 196
-      }
+      "inboundWorkingQty": 0
     },
     {
       "asin": "B0FTMQD7QK",
@@ -3728,7 +3649,7 @@
       "revenuePerDay": 4.6,
       "avgPrice": 69,
       "daysRemaining": 30,
-      "orderByDate": "2026-12-30T13:26:28.934Z",
+      "orderByDate": "2026-12-30T23:06:54.523Z",
       "recommendedQty": 6,
       "urgency": "urgent",
       "discoverable": true,
@@ -3747,20 +3668,28 @@
       "asin": "B0D96SB2VQ",
       "sellerSku": "WT-YT56-01YK",
       "productName": "Martian Simulated Soil Display Jars | Curiosity and Perseverance: Mars in the Palm of Your Hand | Sealed Scientific Display for Collectors, Educators and Space Enthusiasts – Not a Toy",
-      "totalQuantity": 15,
-      "lastUpdatedTime": "2026-12-29T23:14:39Z",
+      "totalQuantity": 14,
+      "lastUpdatedTime": "2026-12-30T14:21:11Z",
       "unitsSold30d": 1,
-      "revenue30d": 0,
+      "revenue30d": 42,
       "velocity": 0.033,
-      "revenuePerDay": 0,
-      "avgPrice": 0,
-      "daysRemaining": 450,
-      "orderByDate": "2028-02-23T13:26:28.934Z",
+      "revenuePerDay": 1.4,
+      "avgPrice": 42,
+      "daysRemaining": 420,
+      "orderByDate": "2028-01-24T23:06:54.523Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
       "fulfillableQty": 14,
-      "inboundWorkingQty": 0
+      "inboundWorkingQty": 0,
+      "fees": {
+        "totalFees": 10.94,
+        "referralFee": 6.3,
+        "fbaFee": 4.64,
+        "referralRate": 0.15,
+        "netAfterFees": 31.06,
+        "atPrice": 42
+      }
     },
     {
       "asin": "B0FTMQD7QK",
@@ -3812,7 +3741,7 @@
       "revenuePerDay": 9.2,
       "avgPrice": 276,
       "daysRemaining": 540,
-      "orderByDate": "2028-05-23T13:26:28.934Z",
+      "orderByDate": "2028-05-23T23:06:54.523Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
@@ -3846,12 +3775,12 @@
       "fulfillableQty": 0,
       "inboundWorkingQty": 0,
       "fees": {
-        "totalFees": 17.19,
-        "referralFee": 10.2,
+        "totalFees": 17.17,
+        "referralFee": 10.18,
         "fbaFee": 6.99,
         "referralRate": 0.15,
-        "netAfterFees": 50.8,
-        "atPrice": 67.99
+        "netAfterFees": 50.68,
+        "atPrice": 67.85
       }
     }
   ]
