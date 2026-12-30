@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-29T22:57:12.917Z",
+  "lastUpdated": "2026-12-30T04:15:51.840Z",
   "inventory": [
     {
       "asin": "B0HHFJ7PMW",
@@ -98,15 +98,15 @@
       "sellerSku": "1N-OGY7-5MMW",
       "condition": "NewItem",
       "inventoryDetails": {
-        "fulfillableQuantity": 34,
+        "fulfillableQuantity": 33,
         "inboundWorkingQuantity": 0,
         "inboundShippedQuantity": 0,
         "inboundReceivingQuantity": 0,
         "reservedQuantity": {
-          "totalReservedQuantity": 0,
+          "totalReservedQuantity": 1,
           "pendingCustomerOrderQuantity": 0,
           "pendingTransshipmentQuantity": 0,
-          "fcProcessingQuantity": 0
+          "fcProcessingQuantity": 1
         },
         "researchingQuantity": {
           "totalResearchingQuantity": 0,
@@ -139,7 +139,7 @@
           "futureSupplyBuyableQuantity": 0
         }
       },
-      "lastUpdatedTime": "2026-12-29T09:21:18Z",
+      "lastUpdatedTime": "2026-12-29T23:42:30Z",
       "productName": "Mars Global Regolith Simulant MGS-1 – Martian Soil Simulant for Research, Hardware Testing, Rover Studies, ISRU Research, and Advanced Education (One Kilogram)",
       "totalQuantity": 34,
       "stores": []
@@ -975,9 +975,9 @@
         "inboundReceivingQuantity": 0,
         "reservedQuantity": {
           "totalReservedQuantity": 1,
-          "pendingCustomerOrderQuantity": 1,
+          "pendingCustomerOrderQuantity": 0,
           "pendingTransshipmentQuantity": 0,
-          "fcProcessingQuantity": 0
+          "fcProcessingQuantity": 1
         },
         "researchingQuantity": {
           "totalResearchingQuantity": 0,
@@ -1010,7 +1010,7 @@
           "futureSupplyBuyableQuantity": 0
         }
       },
-      "lastUpdatedTime": "2026-12-26T23:31:22Z",
+      "lastUpdatedTime": "2026-12-29T23:14:39Z",
       "productName": "Martian Simulated Soil Display Jars | Curiosity and Perseverance: Mars in the Palm of Your Hand | Sealed Scientific Display for Collectors, Educators and Space Enthusiasts – Not a Toy",
       "totalQuantity": 15,
       "stores": []
@@ -3216,6 +3216,37 @@
       "IsGlobalExpressEnabled": false,
       "LastUpdateDate": "2026-12-29T08:32:39Z",
       "ShipmentServiceLevelCategory": "Expedited"
+    },
+    {
+      "BuyerInfo": {},
+      "AmazonOrderId": "111-6984469-3701044",
+      "EarliestShipDate": "2026-12-31T07:59:59Z",
+      "SalesChannel": "Amazon.com",
+      "OrderStatus": "Pending",
+      "NumberOfItemsShipped": 0,
+      "OrderType": "StandardOrder",
+      "IsPremiumOrder": false,
+      "IsPrime": false,
+      "FulfillmentChannel": "AFN",
+      "NumberOfItemsUnshipped": 1,
+      "HasRegulatedItems": false,
+      "IsReplacementOrder": "false",
+      "IsSoldByAB": false,
+      "LatestShipDate": "2026-12-31T07:59:59Z",
+      "ShipServiceLevel": "Expedited",
+      "IsISPU": false,
+      "MarketplaceId": "ATVPDKIKX0DER",
+      "PurchaseDate": "2026-12-29T23:29:40Z",
+      "IsAccessPointOrder": false,
+      "SellerOrderId": "111-6984469-3701044",
+      "PaymentMethod": "Other",
+      "IsBusinessOrder": false,
+      "PaymentMethodDetails": [
+        "Standard"
+      ],
+      "IsGlobalExpressEnabled": false,
+      "LastUpdateDate": "2026-12-29T23:35:42Z",
+      "ShipmentServiceLevelCategory": "Expedited"
     }
   ],
   "predictions": [
@@ -3257,12 +3288,12 @@
       "fulfillableQty": 0,
       "inboundWorkingQty": 0,
       "fees": {
-        "totalFees": 17.18,
-        "referralFee": 10.19,
+        "totalFees": 16.58,
+        "referralFee": 9.59,
         "fbaFee": 6.99,
         "referralRate": 0.15,
-        "netAfterFees": 50.74,
-        "atPrice": 67.92
+        "netAfterFees": 47.35,
+        "atPrice": 63.93
       }
     },
     {
@@ -3270,26 +3301,26 @@
       "sellerSku": "1N-OGY7-5MMW",
       "productName": "Mars Global Regolith Simulant MGS-1 – Martian Soil Simulant for Research, Hardware Testing, Rover Studies, ISRU Research, and Advanced Education (One Kilogram)",
       "totalQuantity": 34,
-      "lastUpdatedTime": "2026-12-29T09:21:18Z",
-      "unitsSold30d": 16,
+      "lastUpdatedTime": "2026-12-29T23:42:30Z",
+      "unitsSold30d": 17,
       "revenue30d": 1086.75,
-      "velocity": 0.533,
+      "velocity": 0.567,
       "revenuePerDay": 36.23,
-      "avgPrice": 67.92,
-      "daysRemaining": 63,
-      "orderByDate": "2027-01-31T22:57:12.542Z",
-      "recommendedQty": 48,
+      "avgPrice": 63.93,
+      "daysRemaining": 60,
+      "orderByDate": "2027-01-29T04:15:51.522Z",
+      "recommendedQty": 51,
       "urgency": "ok",
       "discoverable": true,
-      "fulfillableQty": 34,
+      "fulfillableQty": 33,
       "inboundWorkingQty": 0,
       "fees": {
-        "totalFees": 17.18,
-        "referralFee": 10.19,
+        "totalFees": 16.58,
+        "referralFee": 9.59,
         "fbaFee": 6.99,
         "referralRate": 0.15,
-        "netAfterFees": 50.74,
-        "atPrice": 67.92
+        "netAfterFees": 47.35,
+        "atPrice": 63.93
       }
     },
     {
@@ -3304,7 +3335,7 @@
       "revenuePerDay": 36.8,
       "avgPrice": 276,
       "daysRemaining": 150,
-      "orderByDate": "2027-04-28T22:57:12.542Z",
+      "orderByDate": "2027-04-29T04:15:51.522Z",
       "recommendedQty": 12,
       "urgency": "ok",
       "discoverable": true,
@@ -3388,7 +3419,7 @@
       "revenuePerDay": 4.6,
       "avgPrice": 69,
       "daysRemaining": 720,
-      "orderByDate": "2028-11-18T22:57:12.542Z",
+      "orderByDate": "2028-11-19T04:15:51.522Z",
       "recommendedQty": 6,
       "urgency": "ok",
       "discoverable": true,
@@ -3415,7 +3446,7 @@
       "revenuePerDay": 9.73,
       "avgPrice": 48.67,
       "daysRemaining": 75,
-      "orderByDate": "2027-02-12T22:57:12.542Z",
+      "orderByDate": "2027-02-13T04:15:51.522Z",
       "recommendedQty": 18,
       "urgency": "ok",
       "discoverable": true,
@@ -3442,7 +3473,7 @@
       "revenuePerDay": 1.4,
       "avgPrice": 42,
       "daysRemaining": 270,
-      "orderByDate": "2027-08-26T22:57:12.542Z",
+      "orderByDate": "2027-08-27T04:15:51.522Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
@@ -3515,7 +3546,7 @@
       "revenuePerDay": 13.8,
       "avgPrice": 69,
       "daysRemaining": 515,
-      "orderByDate": "2028-04-27T22:57:12.542Z",
+      "orderByDate": "2028-04-28T04:15:51.522Z",
       "recommendedQty": 18,
       "urgency": "ok",
       "discoverable": true,
@@ -3596,7 +3627,7 @@
       "revenuePerDay": 20.82,
       "avgPrice": 39.05,
       "daysRemaining": 232,
-      "orderByDate": "2027-07-19T22:57:12.542Z",
+      "orderByDate": "2027-07-20T04:15:51.522Z",
       "recommendedQty": 48,
       "urgency": "ok",
       "discoverable": true,
@@ -3623,7 +3654,7 @@
       "revenuePerDay": 19.6,
       "avgPrice": 196,
       "daysRemaining": 130,
-      "orderByDate": "2027-04-08T22:57:12.542Z",
+      "orderByDate": "2027-04-09T04:15:51.522Z",
       "recommendedQty": 9,
       "urgency": "ok",
       "discoverable": true,
@@ -3688,7 +3719,7 @@
       "revenuePerDay": 4.6,
       "avgPrice": 69,
       "daysRemaining": 30,
-      "orderByDate": "2026-12-29T22:57:12.542Z",
+      "orderByDate": "2026-12-30T04:15:51.522Z",
       "recommendedQty": 6,
       "urgency": "urgent",
       "discoverable": true,
@@ -3708,14 +3739,14 @@
       "sellerSku": "WT-YT56-01YK",
       "productName": "Martian Simulated Soil Display Jars | Curiosity and Perseverance: Mars in the Palm of Your Hand | Sealed Scientific Display for Collectors, Educators and Space Enthusiasts – Not a Toy",
       "totalQuantity": 15,
-      "lastUpdatedTime": "2026-12-26T23:31:22Z",
+      "lastUpdatedTime": "2026-12-29T23:14:39Z",
       "unitsSold30d": 1,
       "revenue30d": 0,
       "velocity": 0.033,
       "revenuePerDay": 0,
       "avgPrice": 0,
       "daysRemaining": 450,
-      "orderByDate": "2028-02-22T22:57:12.542Z",
+      "orderByDate": "2028-02-23T04:15:51.522Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
@@ -3772,7 +3803,7 @@
       "revenuePerDay": 9.2,
       "avgPrice": 276,
       "daysRemaining": 540,
-      "orderByDate": "2028-05-22T22:57:12.542Z",
+      "orderByDate": "2028-05-23T04:15:51.522Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
@@ -3806,12 +3837,12 @@
       "fulfillableQty": 0,
       "inboundWorkingQty": 0,
       "fees": {
-        "totalFees": 17.18,
-        "referralFee": 10.19,
+        "totalFees": 16.58,
+        "referralFee": 9.59,
         "fbaFee": 6.99,
         "referralRate": 0.15,
-        "netAfterFees": 50.74,
-        "atPrice": 67.92
+        "netAfterFees": 47.35,
+        "atPrice": 63.93
       }
     }
   ]
