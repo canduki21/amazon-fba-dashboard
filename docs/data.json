@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-31T04:26:53.247Z",
+  "lastUpdated": "2026-12-31T13:41:28.665Z",
   "inventory": [
     {
       "asin": "B0HHFJ7PMW",
@@ -104,9 +104,9 @@
         "inboundReceivingQuantity": 0,
         "reservedQuantity": {
           "totalReservedQuantity": 1,
-          "pendingCustomerOrderQuantity": 1,
+          "pendingCustomerOrderQuantity": 0,
           "pendingTransshipmentQuantity": 0,
-          "fcProcessingQuantity": 0
+          "fcProcessingQuantity": 1
         },
         "researchingQuantity": {
           "totalResearchingQuantity": 0,
@@ -139,7 +139,7 @@
           "futureSupplyBuyableQuantity": 0
         }
       },
-      "lastUpdatedTime": "2026-12-31T00:58:07Z",
+      "lastUpdatedTime": "2026-12-31T05:21:51Z",
       "productName": "Mars Global Regolith Simulant MGS-1 – Martian Soil Simulant for Research, Hardware Testing, Rover Studies, ISRU Research, and Advanced Education (One Kilogram)",
       "totalQuantity": 33,
       "stores": []
@@ -2290,7 +2290,7 @@
         "Standard"
       ],
       "IsGlobalExpressEnabled": false,
-      "LastUpdateDate": "2026-12-15T00:41:06Z",
+      "LastUpdateDate": "2026-12-31T06:08:57Z",
       "ShipmentServiceLevelCategory": "Expedited"
     },
     {
@@ -3270,14 +3270,14 @@
       "sellerSku": "1N-OGY7-5MMW",
       "productName": "Mars Global Regolith Simulant MGS-1 – Martian Soil Simulant for Research, Hardware Testing, Rover Studies, ISRU Research, and Advanced Education (One Kilogram)",
       "totalQuantity": 33,
-      "lastUpdatedTime": "2026-12-31T00:58:07Z",
+      "lastUpdatedTime": "2026-12-31T05:21:51Z",
       "unitsSold30d": 16,
       "revenue30d": 1017.75,
       "velocity": 0.533,
       "revenuePerDay": 33.92,
       "avgPrice": 63.61,
       "daysRemaining": 61,
-      "orderByDate": "2027-01-31T04:26:52.943Z",
+      "orderByDate": "2027-01-31T13:41:28.306Z",
       "recommendedQty": 48,
       "urgency": "ok",
       "discoverable": true,
@@ -3304,7 +3304,7 @@
       "revenuePerDay": 36.8,
       "avgPrice": 276,
       "daysRemaining": 150,
-      "orderByDate": "2027-04-30T04:26:52.943Z",
+      "orderByDate": "2027-04-30T13:41:28.306Z",
       "recommendedQty": 12,
       "urgency": "ok",
       "discoverable": true,
@@ -3388,7 +3388,7 @@
       "revenuePerDay": 4.6,
       "avgPrice": 69,
       "daysRemaining": 720,
-      "orderByDate": "2028-11-20T04:26:52.943Z",
+      "orderByDate": "2028-11-20T13:41:28.306Z",
       "recommendedQty": 6,
       "urgency": "ok",
       "discoverable": true,
@@ -3415,7 +3415,7 @@
       "revenuePerDay": 9.73,
       "avgPrice": 48.67,
       "daysRemaining": 75,
-      "orderByDate": "2027-02-14T04:26:52.943Z",
+      "orderByDate": "2027-02-14T13:41:28.306Z",
       "recommendedQty": 18,
       "urgency": "ok",
       "discoverable": true,
@@ -3442,7 +3442,7 @@
       "revenuePerDay": 1.4,
       "avgPrice": 42,
       "daysRemaining": 270,
-      "orderByDate": "2027-08-28T04:26:52.943Z",
+      "orderByDate": "2027-08-28T13:41:28.306Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
@@ -3515,7 +3515,7 @@
       "revenuePerDay": 13.8,
       "avgPrice": 69,
       "daysRemaining": 520,
-      "orderByDate": "2028-05-04T04:26:52.943Z",
+      "orderByDate": "2028-05-04T13:41:28.306Z",
       "recommendedQty": 18,
       "urgency": "ok",
       "discoverable": true,
@@ -3596,7 +3596,7 @@
       "revenuePerDay": 20.82,
       "avgPrice": 39.05,
       "daysRemaining": 232,
-      "orderByDate": "2027-07-21T04:26:52.943Z",
+      "orderByDate": "2027-07-21T13:41:28.306Z",
       "recommendedQty": 48,
       "urgency": "ok",
       "discoverable": true,
@@ -3680,7 +3680,7 @@
       "revenuePerDay": 4.6,
       "avgPrice": 69,
       "daysRemaining": 30,
-      "orderByDate": "2026-12-31T04:26:52.943Z",
+      "orderByDate": "2026-12-31T13:41:28.306Z",
       "recommendedQty": 6,
       "urgency": "urgent",
       "discoverable": true,
@@ -3707,7 +3707,7 @@
       "revenuePerDay": 1.4,
       "avgPrice": 42,
       "daysRemaining": 420,
-      "orderByDate": "2028-01-25T04:26:52.943Z",
+      "orderByDate": "2028-01-25T13:41:28.306Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
@@ -3772,7 +3772,7 @@
       "revenuePerDay": 9.2,
       "avgPrice": 276,
       "daysRemaining": 540,
-      "orderByDate": "2028-05-24T04:26:52.943Z",
+      "orderByDate": "2028-05-24T13:41:28.306Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
