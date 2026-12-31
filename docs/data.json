@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-12-30T23:06:54.857Z",
+  "lastUpdated": "2026-12-31T04:26:53.247Z",
   "inventory": [
     {
       "asin": "B0HHFJ7PMW",
@@ -98,13 +98,13 @@
       "sellerSku": "1N-OGY7-5MMW",
       "condition": "NewItem",
       "inventoryDetails": {
-        "fulfillableQuantity": 33,
+        "fulfillableQuantity": 32,
         "inboundWorkingQuantity": 0,
         "inboundShippedQuantity": 0,
         "inboundReceivingQuantity": 0,
         "reservedQuantity": {
-          "totalReservedQuantity": 0,
-          "pendingCustomerOrderQuantity": 0,
+          "totalReservedQuantity": 1,
+          "pendingCustomerOrderQuantity": 1,
           "pendingTransshipmentQuantity": 0,
           "fcProcessingQuantity": 0
         },
@@ -139,7 +139,7 @@
           "futureSupplyBuyableQuantity": 0
         }
       },
-      "lastUpdatedTime": "2026-12-30T11:57:41Z",
+      "lastUpdatedTime": "2026-12-31T00:58:07Z",
       "productName": "Mars Global Regolith Simulant MGS-1 – Martian Soil Simulant for Research, Hardware Testing, Rover Studies, ISRU Research, and Advanced Education (One Kilogram)",
       "totalQuantity": 33,
       "stores": []
@@ -3185,6 +3185,37 @@
       "IsGlobalExpressEnabled": false,
       "LastUpdateDate": "2026-12-30T11:56:27Z",
       "ShipmentServiceLevelCategory": "Expedited"
+    },
+    {
+      "BuyerInfo": {},
+      "AmazonOrderId": "112-3088489-0964224",
+      "EarliestShipDate": "2027-01-01T07:59:59Z",
+      "SalesChannel": "Amazon.com",
+      "OrderStatus": "Pending",
+      "NumberOfItemsShipped": 0,
+      "OrderType": "StandardOrder",
+      "IsPremiumOrder": false,
+      "IsPrime": false,
+      "FulfillmentChannel": "AFN",
+      "NumberOfItemsUnshipped": 1,
+      "HasRegulatedItems": false,
+      "IsReplacementOrder": "false",
+      "IsSoldByAB": false,
+      "LatestShipDate": "2027-01-01T07:59:59Z",
+      "ShipServiceLevel": "Expedited",
+      "IsISPU": false,
+      "MarketplaceId": "ATVPDKIKX0DER",
+      "PurchaseDate": "2026-12-31T00:51:45Z",
+      "IsAccessPointOrder": false,
+      "SellerOrderId": "112-3088489-0964224",
+      "PaymentMethod": "Other",
+      "IsBusinessOrder": false,
+      "PaymentMethodDetails": [
+        "Standard"
+      ],
+      "IsGlobalExpressEnabled": false,
+      "LastUpdateDate": "2026-12-31T00:51:47Z",
+      "ShipmentServiceLevelCategory": "Expedited"
     }
   ],
   "predictions": [
@@ -3226,12 +3257,12 @@
       "fulfillableQty": 0,
       "inboundWorkingQty": 0,
       "fees": {
-        "totalFees": 17.17,
-        "referralFee": 10.18,
+        "totalFees": 16.53,
+        "referralFee": 9.54,
         "fbaFee": 6.99,
         "referralRate": 0.15,
-        "netAfterFees": 50.68,
-        "atPrice": 67.85
+        "netAfterFees": 47.08,
+        "atPrice": 63.61
       }
     },
     {
@@ -3239,26 +3270,26 @@
       "sellerSku": "1N-OGY7-5MMW",
       "productName": "Mars Global Regolith Simulant MGS-1 – Martian Soil Simulant for Research, Hardware Testing, Rover Studies, ISRU Research, and Advanced Education (One Kilogram)",
       "totalQuantity": 33,
-      "lastUpdatedTime": "2026-12-30T11:57:41Z",
-      "unitsSold30d": 15,
+      "lastUpdatedTime": "2026-12-31T00:58:07Z",
+      "unitsSold30d": 16,
       "revenue30d": 1017.75,
-      "velocity": 0.5,
+      "velocity": 0.533,
       "revenuePerDay": 33.92,
-      "avgPrice": 67.85,
-      "daysRemaining": 66,
-      "orderByDate": "2027-02-04T23:06:54.523Z",
-      "recommendedQty": 45,
+      "avgPrice": 63.61,
+      "daysRemaining": 61,
+      "orderByDate": "2027-01-31T04:26:52.943Z",
+      "recommendedQty": 48,
       "urgency": "ok",
       "discoverable": true,
-      "fulfillableQty": 33,
+      "fulfillableQty": 32,
       "inboundWorkingQty": 0,
       "fees": {
-        "totalFees": 17.17,
-        "referralFee": 10.18,
+        "totalFees": 16.53,
+        "referralFee": 9.54,
         "fbaFee": 6.99,
         "referralRate": 0.15,
-        "netAfterFees": 50.68,
-        "atPrice": 67.85
+        "netAfterFees": 47.08,
+        "atPrice": 63.61
       }
     },
     {
@@ -3273,7 +3304,7 @@
       "revenuePerDay": 36.8,
       "avgPrice": 276,
       "daysRemaining": 150,
-      "orderByDate": "2027-04-29T23:06:54.523Z",
+      "orderByDate": "2027-04-30T04:26:52.943Z",
       "recommendedQty": 12,
       "urgency": "ok",
       "discoverable": true,
@@ -3357,7 +3388,7 @@
       "revenuePerDay": 4.6,
       "avgPrice": 69,
       "daysRemaining": 720,
-      "orderByDate": "2028-11-19T23:06:54.523Z",
+      "orderByDate": "2028-11-20T04:26:52.943Z",
       "recommendedQty": 6,
       "urgency": "ok",
       "discoverable": true,
@@ -3384,7 +3415,7 @@
       "revenuePerDay": 9.73,
       "avgPrice": 48.67,
       "daysRemaining": 75,
-      "orderByDate": "2027-02-13T23:06:54.523Z",
+      "orderByDate": "2027-02-14T04:26:52.943Z",
       "recommendedQty": 18,
       "urgency": "ok",
       "discoverable": true,
@@ -3411,7 +3442,7 @@
       "revenuePerDay": 1.4,
       "avgPrice": 42,
       "daysRemaining": 270,
-      "orderByDate": "2027-08-27T23:06:54.523Z",
+      "orderByDate": "2027-08-28T04:26:52.943Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
@@ -3484,7 +3515,7 @@
       "revenuePerDay": 13.8,
       "avgPrice": 69,
       "daysRemaining": 520,
-      "orderByDate": "2028-05-03T23:06:54.523Z",
+      "orderByDate": "2028-05-04T04:26:52.943Z",
       "recommendedQty": 18,
       "urgency": "ok",
       "discoverable": true,
@@ -3565,7 +3596,7 @@
       "revenuePerDay": 20.82,
       "avgPrice": 39.05,
       "daysRemaining": 232,
-      "orderByDate": "2027-07-20T23:06:54.523Z",
+      "orderByDate": "2027-07-21T04:26:52.943Z",
       "recommendedQty": 48,
       "urgency": "ok",
       "discoverable": true,
@@ -3649,7 +3680,7 @@
       "revenuePerDay": 4.6,
       "avgPrice": 69,
       "daysRemaining": 30,
-      "orderByDate": "2026-12-30T23:06:54.523Z",
+      "orderByDate": "2026-12-31T04:26:52.943Z",
       "recommendedQty": 6,
       "urgency": "urgent",
       "discoverable": true,
@@ -3676,7 +3707,7 @@
       "revenuePerDay": 1.4,
       "avgPrice": 42,
       "daysRemaining": 420,
-      "orderByDate": "2028-01-24T23:06:54.523Z",
+      "orderByDate": "2028-01-25T04:26:52.943Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
@@ -3741,7 +3772,7 @@
       "revenuePerDay": 9.2,
       "avgPrice": 276,
       "daysRemaining": 540,
-      "orderByDate": "2028-05-23T23:06:54.523Z",
+      "orderByDate": "2028-05-24T04:26:52.943Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
@@ -3775,12 +3806,12 @@
       "fulfillableQty": 0,
       "inboundWorkingQty": 0,
       "fees": {
-        "totalFees": 17.17,
-        "referralFee": 10.18,
+        "totalFees": 16.53,
+        "referralFee": 9.54,
         "fbaFee": 6.99,
         "referralRate": 0.15,
-        "netAfterFees": 50.68,
-        "atPrice": 67.85
+        "netAfterFees": 47.08,
+        "atPrice": 63.61
       }
     }
   ]
