@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2027-01-01T23:01:19.655Z",
+  "lastUpdated": "2027-01-02T04:09:56.672Z",
   "inventory": [
     {
       "asin": "B0HHFJ7PMW",
@@ -728,9 +728,9 @@
         "inboundReceivingQuantity": 0,
         "reservedQuantity": {
           "totalReservedQuantity": 3,
-          "pendingCustomerOrderQuantity": 3,
+          "pendingCustomerOrderQuantity": 0,
           "pendingTransshipmentQuantity": 0,
-          "fcProcessingQuantity": 0
+          "fcProcessingQuantity": 3
         },
         "researchingQuantity": {
           "totalResearchingQuantity": 1,
@@ -763,7 +763,7 @@
           "futureSupplyBuyableQuantity": 0
         }
       },
-      "lastUpdatedTime": "2027-01-01T12:56:10Z",
+      "lastUpdatedTime": "2027-01-02T00:06:30Z",
       "productName": "Lunar Highlands Engineering Grade Regolith Simulant LHS-1E – Moon Soil Simulant for Rover Testing, Research, Hardware Testing, and Geotechnical Studies (1, Kilogram)",
       "totalQuantity": 126,
       "stores": []
@@ -815,7 +815,7 @@
           "futureSupplyBuyableQuantity": 0
         }
       },
-      "lastUpdatedTime": "2026-12-14T17:34:19Z",
+      "lastUpdatedTime": "2027-01-02T03:23:46Z",
       "productName": "Lunar Highlands Engineering Grade Regolith Simulant LHS-1E – Moon Soil Simulant for Rover Testing, Research, Hardware Testing, and Geotechnical Studies (Five Kilograms)",
       "totalQuantity": 13,
       "stores": []
@@ -3086,7 +3086,7 @@
       "revenuePerDay": 29.44,
       "avgPrice": 63.09,
       "daysRemaining": 68,
-      "orderByDate": "2027-02-08T23:01:19.311Z",
+      "orderByDate": "2027-02-09T04:09:56.403Z",
       "recommendedQty": 42,
       "urgency": "ok",
       "discoverable": true,
@@ -3113,7 +3113,7 @@
       "revenuePerDay": 36.8,
       "avgPrice": 276,
       "daysRemaining": 150,
-      "orderByDate": "2027-05-01T23:01:19.311Z",
+      "orderByDate": "2027-05-02T04:09:56.403Z",
       "recommendedQty": 12,
       "urgency": "ok",
       "discoverable": true,
@@ -3197,7 +3197,7 @@
       "revenuePerDay": 4.6,
       "avgPrice": 69,
       "daysRemaining": 720,
-      "orderByDate": "2028-11-21T23:01:19.311Z",
+      "orderByDate": "2028-11-22T04:09:56.403Z",
       "recommendedQty": 6,
       "urgency": "ok",
       "discoverable": true,
@@ -3224,7 +3224,7 @@
       "revenuePerDay": 9.73,
       "avgPrice": 48.67,
       "daysRemaining": 75,
-      "orderByDate": "2027-02-15T23:01:19.311Z",
+      "orderByDate": "2027-02-16T04:09:56.403Z",
       "recommendedQty": 18,
       "urgency": "ok",
       "discoverable": true,
@@ -3251,7 +3251,7 @@
       "revenuePerDay": 1.4,
       "avgPrice": 42,
       "daysRemaining": 270,
-      "orderByDate": "2027-08-29T23:01:19.311Z",
+      "orderByDate": "2027-08-30T04:09:56.403Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
@@ -3324,7 +3324,7 @@
       "revenuePerDay": 13.8,
       "avgPrice": 69,
       "daysRemaining": 520,
-      "orderByDate": "2028-05-05T23:01:19.311Z",
+      "orderByDate": "2028-05-06T04:09:56.403Z",
       "recommendedQty": 18,
       "urgency": "ok",
       "discoverable": true,
@@ -3398,14 +3398,14 @@
       "sellerSku": "LE-M9RA-IUOW",
       "productName": "Lunar Highlands Engineering Grade Regolith Simulant LHS-1E – Moon Soil Simulant for Rover Testing, Research, Hardware Testing, and Geotechnical Studies (1, Kilogram)",
       "totalQuantity": 126,
-      "lastUpdatedTime": "2027-01-01T12:56:10Z",
+      "lastUpdatedTime": "2027-01-02T00:06:30Z",
       "unitsSold30d": 13,
       "revenue30d": 480.2,
       "velocity": 0.433,
       "revenuePerDay": 16.01,
       "avgPrice": 36.94,
       "daysRemaining": 290,
-      "orderByDate": "2027-09-18T23:01:19.311Z",
+      "orderByDate": "2027-09-19T04:09:56.403Z",
       "recommendedQty": 39,
       "urgency": "ok",
       "discoverable": true,
@@ -3425,7 +3425,7 @@
       "sellerSku": "LV-HT0X-91ID",
       "productName": "Lunar Highlands Engineering Grade Regolith Simulant LHS-1E – Moon Soil Simulant for Rover Testing, Research, Hardware Testing, and Geotechnical Studies (Five Kilograms)",
       "totalQuantity": 13,
-      "lastUpdatedTime": "2026-12-14T17:34:19Z",
+      "lastUpdatedTime": "2027-01-02T03:23:46Z",
       "unitsSold30d": 0,
       "revenue30d": 0,
       "velocity": 0,
@@ -3489,7 +3489,7 @@
       "revenuePerDay": 4.6,
       "avgPrice": 69,
       "daysRemaining": 30,
-      "orderByDate": "2027-01-01T23:01:19.311Z",
+      "orderByDate": "2027-01-02T04:09:56.403Z",
       "recommendedQty": 6,
       "urgency": "urgent",
       "discoverable": true,
@@ -3516,7 +3516,7 @@
       "revenuePerDay": 1.4,
       "avgPrice": 42,
       "daysRemaining": 420,
-      "orderByDate": "2028-01-26T23:01:19.311Z",
+      "orderByDate": "2028-01-27T04:09:56.403Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
@@ -3581,7 +3581,7 @@
       "revenuePerDay": 9.2,
       "avgPrice": 276,
       "daysRemaining": 540,
-      "orderByDate": "2028-05-25T23:01:19.311Z",
+      "orderByDate": "2028-05-26T04:09:56.403Z",
       "recommendedQty": 3,
       "urgency": "ok",
       "discoverable": true,
